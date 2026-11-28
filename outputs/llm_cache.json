@@ -1,0 +1,842 @@
+{
+ "5ccaf0d2ae599c0c62e0114b368b12d8022726009936d2addb0ff83f1d57d2f3": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"High load and 40% degraded UEs; free 6\u202fdB boost will raise SINR, improve worst\u2011UE throughput and overall demand met.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "d9377ec4f21941576b521a7fb21cf9ca48ead57151e29ab39259f9188eead30a": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"High load, low worst\u2011UE throughput, and many degraded UEs; free 6\u202fdB boost should raise SINR and CQI, improving overall and worst\u2011case demand met.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "5a425366303cde401deb5e4649b23074bf374ceea5330f3035ae7a91a0b568b4": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load and poor worst\u2011UE throughput; free 6\u202fdB boost should raise SINR and overall demand met without cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "004c130d400b3888a98f86255c67187f68b5a6f4ac8094700826eb97db019baa": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load and low worst\u2011UE throughput; free 6\u202fdB boost should raise SINR and improve overall demand met without cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "dbf8f499374ce478cae10d18ee2cecb8c7840498edde6c7e2898c3317c9b3288": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"Free power boost; high load and low worst\u2011UE throughput suggest higher SINR will improve overall and degraded users' demand met.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "9ab71d4f2ddfabd4ee1047e9637e2d46053f572d010b8eaa3b3d4c311326d7fc": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"Free 6\u202fdB boost can improve edge UE SINR, raising worst\u2011UE throughput and overall demand met without cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "57f5df296d8b0bef318ff375b54ed201b14b9c7aaf05069b6f26f709e8226122": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"Zero cost power boost can improve SINR for many degraded UEs, raising overall demand met and worst\u2011UE performance.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "3e913edd5c301ac7ab0359027236f8e57dc7ea7b61722f178e04042312e647f6": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"High load, 80% degraded UEs, low throughput; free 6\u202fdB boost should improve SINR and overall demand met.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "ea9a8c360efcca6e8f1926ff4e825c297be741eb4eb2ed9ee8dfc6525cccb26d": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load, low worst\u2011UE throughput, and free 6\u202fdB boost should raise SINR and improve overall demand met.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "ae18336379dbbcca79dffe21ded65611d8831aa506dd3a5a4da005bb0c01135f": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"High load with some risk; free 6\u202fdB boost can raise SINR for edge UEs, likely increasing demand met without cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "8cef7ac73d36e98609a6032aea4695ef5f338b98d9670a69c6943342423d2396": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"High load, 60% degraded UEs, low worst\u2011UE throughput; free 6\u202fdB boost should raise SINR and improve overall demand met.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "6bd70a8894d28152d5faee91b8c12a035871d492a2fac922fa86ec4151f393eb": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"Free 6\u202fdB boost improves SINR and loss, likely raising throughput for many degraded UEs and increasing overall demand met.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "1f87d5f4ca9b8c6b0167086ce1c59df314fa416fad94465059249fb365cbf5f4": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"High load (95.8%) with good SINR; power_up is free and will boost capacity, likely raising average demand met and reducing risk of outages.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "0704c562691fa1bedbbe2f7ec1872409f18628808b0ed8b3ec6dc18e299e9656": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"Free power boost improves SINR, raising throughput and worst\u2011UE performance under high load.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "8ff62cbed648d7a4d28a28f5a3556faee19e4303b47763241a3e26e8bf72a424": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load and very low worst\u2011UE throughput; free 6\u202fdB boost should improve SINR and raise demand met for edge users.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "e869bb0cbb50496c5cd2da513b927552b1cf45d97b369796e463557d1929484a": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"Free 6\u202fdB boost improves SINR and reduces loss, likely raising overall throughput and meeting demand under high load and degraded UE fraction.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "a8181923dba5d0fd86272861472a2b3a8277c3911363c480a350b6cf55639312": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"Free power boost will raise SINR, reduce loss and improve throughput under high load, likely increasing demand met without any cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "3c729a14f651a6be2145563e62d39d5995c2b43c5db41cf36512880dd23be059": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"Free power boost can raise SINR for many degraded UEs, likely improving overall throughput and worst\u2011UE performance under high load.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "d7551f205b478be701e138f42d4c090121a907f52e72d3e4f96e712fc7d27aa1": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and low worst\u2011UE throughput; PF improves fairness and demand met without cost, likely raising overall throughput more than power increase.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "a17f15242873e4236b1d55c950ee21ccdc81e2d0aa4e6cc7dd44e6a0dd725b53": {
+  "raw": "{\"action\": \"load_reduce\", \"reason\": \"High load (0.892) and 60% degraded UEs; reducing active UEs will markedly improve demand met without any power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "b5ffba07b30ebf2a848b7d627a85c915d4b926783affe99498cfaf06ad5c89e3": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load, low worst\u2011UE throughput and large spread indicate unfair scheduling; switching to Proportional Fair should boost degraded UEs and overall demand met without cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "44895bc86edfa241ce037a3e917c568ec71956d25667bc955fbec00042273b0b": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and low worst\u2011UE throughput; PF improves fairness and cell\u2011edge rates without cost, likely raising overall demand met.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "babbf4f8d7c20f1c5b15aa44fbbd8c79d82ea99f5a0610448d19d1b79632711d": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and fairness issues; PF improves worst UE throughput and overall demand met without cost, likely raising average above current 70%.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "56a640756b49ceded5dab5069e0dcd5b4ced15388b7b39e93ae550e1ed121a66": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and low worst\u2011UE throughput; switching to PF improves fairness and overall demand met without any power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "e7fb3ff2d4f1682e0f773494242803a5809f92fa9d4c165f807add7b7b9fd84a": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"High load and many degraded UEs; boosting power should raise SINR and throughput enough to offset the 5\u2011point cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "a766a8c3298be247c570eb10b4c6b693d708bc547d2e240fbc0bd88abb681b28": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"High load, many degraded UEs; 6\u202fdB boost should raise SINR and throughput enough to offset 5\u2011point cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "03b77780c4452b2751fb7dc6a106359435efdaef48f1c784a2fb2e2d4886614a": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load, large degraded fraction, and low worst\u2011UE throughput suggest power increase will boost SINR and overall demand met, outweighing the 5\u2011point cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "9d95978eb464e6c34fea145794a3b3391ffd66b01c1cce9280347d0c3c21eebf": {
+  "raw": "{\"action\": \"load_reduce\", \"reason\": \"Cell load is near capacity (0.91) with 20% degraded UEs; reducing active UEs will likely raise demand met to ~100% without any cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "0fd4f5a6734b6995dd8f26f8406336bf201b16a7015fad51c65e7231329a4c7d": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"High load, low throughput, many degraded UEs; 6\u202fdB boost should raise demand met >5\u202fpts, outweighing power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "dbcfdf2877baf078b21a6946987a4af5e1f5eeb6aef74c7c629a5a96f4ed4693": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"High load and 60% degraded UEs; modest throughput (74%). Power boost likely raises SINR, improving demand met >5% to offset 5\u2011point cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "f91e1479414597dbed36dc7d009e2bcb371fc52c6d1d5d10a1b317ccef5f78fb": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load (95.8%) and risk; dropping 40% UEs likely raises demand met near 100% without cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "0cce314a084b756e8942f0c41b98de8bdeed63b7a9f80c3b2cbdac25611b2700": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and low worst\u2011UE throughput; PF improves fairness and likely raises average demand met without any power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "ee538953f0b4f0eb42cc870def39515e2860739f5539bd2b9a4550f55c8da4ee": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and very low worst\u2011UE throughput; switching to Proportional Fair improves fairness and likely raises overall demand met without any cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "ec15e5977617764b8b8f6dd24aef4efd3f3e5ddb8d4d5f32b9e0db52e5d0977e": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load, loss, and low worst\u2011UE throughput; 6\u202fdB boost should raise SINR, improve overall demand met enough to offset 5\u2011point cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "d935f49fec73423097ef085e75d1af3e6d75c49f2d2ba25e7d0ae1f1c407b746": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"High load, loss, and low worst\u2011UE throughput; extra 6\u202fdB should boost SINR and demand met >5\u202f% offsetting power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "fb40ce9bcac4c9d361f571bf6e41b1be114b96720695d51033c6499c48bb94e4": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"High load, many degraded UEs, low worst throughput; extra 6\u202fdB likely boosts SINR and demand met enough to offset 5\u2011point cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "7d52da21c2e15a4a2bf933dd9bacb1257ebdea2d1f91acb5221b0b11d7d202cb": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load (0.89) and 40% degraded UEs; worst UE only 38% demand met. Dropping 40% UEs likely raises average demand met well above 10\u2011point power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "a2e26fd1c17f581bd98c2508f9a07dd548e93f77ec0c05dc2d544dc2da0173c4": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load, low worst UE throughput, and large spread indicate unfair scheduling; switching to PF should boost average demand met without cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "852e94214cc175dafdc8bcc3c0f2548fa35511efcd9f0405d5857222c2c380e2": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and low worst\u2011UE throughput; PF improves fairness and worst\u2011UE demand without incurring power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "4278d8d0cb55966b31b8f186d937289d0fa4690e7cf4ad1fc3b80e4dedbba76d": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load (0.91) and low worst\u2011UE throughput (25%). Dropping 40% of UEs reduces congestion, likely raising overall demand met close to 100% without cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "86a4adc9bda180c582cacc529662e3e2a03132df5932b8be8d2293110954baad": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load (0.906) and many degraded UEs; dropping 40% reduces congestion, likely raising average demand met well above cost of power increase.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "aa7acb554a5d8c463568b9902855271d0b93db546e878b273c762a2dc9065bc4": {
+  "raw": "{\n  \"action\": \"no_action\",\n  \"reason\": \"Current throughput ~79% already high; power_up cost outweighs likely gain, scheduler change may reduce avg, load reduction cuts demand.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "c759f9b6eb9f18f5d8380bb85f84f57574bcbe80f8d9004b4c7a781b5aa1db67": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and 60% degraded UEs; PF improves fairness and worst\u2011UE throughput without cost, likely raising overall demand met beyond current 73%.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "d2e5037234845c1ee1b2e803adb7a6f9ce8b909788f9a09783654f64a5b3fe50": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and 80% degraded UEs; PF improves fairness and worst\u2011UE throughput, likely raising average demand met without incurring power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "1e70a522a493c47021ea4828f835c8c49762a8988161184d953fc21555e076b2": {
+  "raw": "{\"action\": \"load_reduce\", \"reason\": \"High load, low worst\u2011UE throughput, and many degraded users; dropping 40% of UEs should quickly improve average demand met without any cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "351420a5e0a8c186228719e8dedda4d5411a918374d20b4660e97e7860077a4c": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High SINR and throughput already; PF can improve fairness and reduce risk for degraded UEs without power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "6ed0061358ece9ffc03c3c274369aaafa733157b20c8083662c6b857f8bae8dc": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load, 60% degraded, low worst\u2011UE throughput; PF improves fairness and boosts demand met without cost, likely outweighing power\u2011up benefit.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "ed5bb10212943c8b3f2ac983ba5c5219b6ef4ea8d8ba925a45a6211e6ded4105": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and 60% degraded UEs; PF improves fairness and worst\u2011UE throughput without cost, likely raising overall demand met beyond current 74%.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "6954ae938a38c038dc315cce931a4d2078a57431dc55d73f115834fb98ed6d8c": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load, good SINR; power gain unlikely to offset 10\u2011point cost. Switching to Proportional Fair improves fairness and worst\u2011UE performance without any cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "bfa539f428b50f7c9b5555a246eba80a64a4720b5bc7a3c041785294c2b183a9": {
+  "raw": "{\"action\": \"load_reduce\", \"reason\": \"Cell load is near capacity (0.935) with low worst\u2011UE throughput; dropping 40% of UEs reduces load, likely raising average demand met without any cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "8c82d1b057f398a96f27dd949d4ed63e71c8653ec9cbb89d7e2d33dca63516c9": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load, poor worst\u2011UE throughput, and large spread suggest fairness issue; PF improves fairness without power cost, likely raising overall demand met.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "7ba4ffdae54daaff0cb7a15a23ff3a1922abdb37989f6e525d5e1d32dbd0fc96": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and many degraded UEs; PF improves fairness and worst\u2011UE throughput without power cost, likely raising overall demand met.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "60fbf7657cfe205798c6d0ad963d43ba5aae4d5c8cf402e524f19480ff59939d": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and poor fairness; switching to Proportional Fair improves worst\u2011UE throughput and overall demand met without cost, likely raising utility above current state.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "22af0fe1f085763cfb684b29e8414d1c85db950faec1a9535eee5aa4dbea0ac5": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High spread and many degraded UEs; PF improves fairness and likely raises overall demand met without cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "3df2444f570a616c630e4ff054257d96dc79cf11c64d579c69ce8709839298a5": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load, low worst\u2011UE throughput and fairness; switching to Proportional Fair improves equity and likely raises overall demand met without any power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "e2c5424219180cc9bc625382640a1e5f7e9b674c93944270ee19bfaf923d94ab": {
+  "raw": "{\"action\": \"load_reduce\", \"reason\": \"High load and 60% degraded UEs; dropping 40% will relieve congestion, boost average demand met for remaining users without any cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "7a448f9961912ac40a127435c6a61e6769cb996d5b51352c152ded9f5e7d35be": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load, low worst\u2011UE throughput, and large fairness spread suggest MaxC/I harms fairness; PF can boost degraded UEs without power cost, improving overall demand met.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "5e8822b91a2b4d541de2da03813bd939bfdabf409a0cf4a254627ba80b500a99": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"Very high load (0.9) and poor worst\u2011UE throughput (25%); dropping 40% of UEs should raise overall demand\u2011met percentage without any cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "7b76cbfdc8f016545788a53d51b4e6d4f35dbdaef0c2f5c2ab6374f1161b199c": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and poor worst\u2011UE throughput; switching to Proportional Fair improves fairness and likely raises overall demand met without cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "8c46b0f150444db1d827cc337a25f1e15a45d38d88ca160771470bd7955a0e7d": {
+  "raw": "{\"action\": \"load_reduce\", \"reason\": \"High load (90%) and low worst\u2011UE throughput (14%) indicate congestion; dropping 40% of UEs should markedly boost demand\u2011met % without any cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "654adab4fcc079a44b2fd8d3fb3ce45f0a2f9808059995f964e345568bfe7ff3": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load (0.85) and 60% degraded UEs; dropping 40% reduces congestion, likely raising demand\u2011met % substantially without any cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "381fbf17e02212f66d2734a0f009af3d95d8e1fec3ab39c7726d6ca7f5a8b79c": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and poor worst\u2011UE throughput; switching to PF improves fairness and edge performance without incurring power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "49d157d1f155689e1d5c4e134799bee20d1f2c740003ca54e8396d02844c0ef2": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and poor worst\u2011UE performance; switching to Proportional Fair improves fairness and edge throughput without power cost, likely raising overall demand met.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "19997d77e2ef638bdbe2256da2f1d58f3a9927672a837f190116bc30a3922865": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and 20% degraded UEs; switching to Proportional Fair improves fairness and worst\u2011UE throughput without incurring power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "3f0c8c4ae6409b0c1517172b2b69f9fd3819114764a6e2bd414085609605929b": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and many degraded UEs; PF improves fairness and worst\u2011UE throughput without cost, likely raising overall demand met.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "5b6d5834e1c0f041e25cc7c78e7faad7f74fa308b002d1d517669999d931f9de": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and risk; PF improves fairness and worst\u2011UE throughput without cost, likely raising overall demand met beyond current 74%.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "c85549394b7281f96d41c79ea01168bde95201c6b21d4194076c425a5c71b802": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load (0.96) risks degradation; dropping 40% of UEs likely restores demand\u2011met to ~100% without cost, maximizing utility.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "07bbcd272286285b09c0cfee7ca7643fb61f0ac0cc3611cacf192ce2db9a7184": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load and moderate SINR; 6\u202fdB boost should raise average throughput above 90%, offsetting the 15\u2011point cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "7f7958a9d7467499711bac5ffb2250dcf2dbead0681b9747a3bc77e813f70323": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and poor fairness; PF improves worst UE throughput and overall demand met without cost, likely raising utility above current 70%.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "2bb2f2f3c6e8cb64522d6670d4aab8d1be449ac6b7694e193892ff537e64c9ad": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load, loss, and risk; dropping 40% of UEs likely raises demand met for remaining users without any power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "15f624614d7b2f63633df18137e5a11dc450b30b7c378dd9b1a60fe9508989a7": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load, low worst\u2011UE throughput and fairness; switching to Proportional Fair improves equity and overall demand met without power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "b225f6f0e2c3b2e413bfedeee533e417b66fe985208674c080539c0dc8336f23": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load, low worst\u2011UE throughput, and many degraded users; PF improves fairness and worst\u2011UE performance without cost, likely raising overall demand met.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "861833ed0c0b490839041a3cac6b09dd384560dc2f863464c5414fed26c96ed7": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load and many degraded UEs; dropping 40% will relieve congestion, raise average demand met close to 100% without cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "c6a5731ae5095c4d48c6a2733c3801dd631b14785b1670fba8c9958e46ec06ac": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load, many degraded UEs, and very low worst\u2011UE throughput; switching to Proportional Fair improves fairness and demand met without incurring power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "a41caa5a935eabd5ba9681599b45230c4b8ead9f493809aec91da2f9ca068577": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and many degraded UEs; PF improves fairness, boosting worst\u2011UE throughput without cost, likely raising overall demand met more than power_up's penalty.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "4f61e4f9738d6f4a35e26278f81a8cbd206d934ba22bf5c217c0abde383bb374": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and low worst\u2011UE throughput; switching to Proportional Fair improves fairness and overall demand met without incurring power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "43e8440bc73f0d219bd2c60eb0c7be63402a947c2052d1ccb53e7e451cbc968d": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load and poor worst\u2011UE performance; dropping 40% of UEs instantly relieves congestion, likely raising demand\u2011met % dramatically without cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "1245836e5ee8c310e473c297e0b7cb1de2c356d7ac58c3ae01ef07f490201547": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and poor worst\u2011UE throughput; PF improves fairness and overall demand met without power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "111f6485c0fa5d3f69a3c3fb6f74b09e50124b9073bd55c413785ea6b09afefd": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load, low worst\u2011UE throughput and many degraded users; switching to PF improves fairness and worst\u2011case demand without any power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "9c7f7318de310dd1c3d32a102db076f444003f098af554870a04ecc20cd444a8": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"High load, low worst\u2011UE throughput, and many degraded users; 6\u202fdB boost should raise SINR and overall demand met enough to offset 20\u2011point cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "5765a4a17b916b5363ce265a1b61df97c83bacba7e6b63fee6594e4aaf431a99": {
+  "raw": "{\"action\": \"load_reduce\", \"reason\": \"High load (0.873) and many degraded UEs (40%); reducing active UEs will relieve congestion, likely raising average demand met well above current 70%.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "d43cf98378d6d65ce4fc50d659273e0b9eab8f9af38cf0b4d06b64a89d272de1": {
+  "raw": "{\"action\":\"no_action\",\"reason\":\"High SINR and throughput; power up cost outweighs marginal gain; scheduler already yielding good fairness; no need to drop load.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "35c27f720180fd67850f10103332b36519c7f7612ab0736392d5163ad5a086d3": {
+  "raw": "{\"action\": \"load_reduce\", \"reason\": \"High load, many degraded UEs, low worst\u2011UE throughput; reducing active UEs will relieve congestion and raise average demand met significantly.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "2f6331cc9b10f6efa9de083e5bb9ac7e2b36accbdbefef4dfd7bb3fe0512d1c2": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and many degraded UEs; switching to Proportional Fair improves fairness and worst\u2011UE throughput without incurring power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "50899b4910d7331616c472e70e3683b4a63d9674bdcc300f1e700d311813c3f1": {
+  "raw": "{\"action\": \"no_action\", \"reason\": \"Throughput already ~90% with good SINR; power up cost outweighs modest gain, scheduler change may reduce avg, load reduction harms service.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "2eaa51c20e872aca8e0dd5c38be80a416220569d10655da4b0e86796c369433a": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and poor worst\u2011UE throughput; PF scheduler improves fairness and likely raises overall demand met without power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "9549507bd2e1c893574f2ad92f0023e6bb0b1dce04e482f3761bd11eee143c43": {
+  "raw": "{\"action\": \"load_reduce\", \"reason\": \"High load and very low worst\u2011UE throughput; dropping 40% of UEs improves average demand met without cost, outweighing other options.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "0fdef9098ae8c801c2a1f1dbf06d3213a8abc3ffd94632798c6f4a4412770f78": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load, low worst\u2011UE throughput, and many degraded users; dropping 40% of UEs should relieve congestion and raise average demand met without cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "af2425d1cc6227d5b91120883a44fcf4b520301c48ba0174e90290eec79ef3f2": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load, low throughput, and many degraded UEs; switching to Proportional Fair improves fairness and worst\u2011UE performance without cost, likely raising average demand met.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "f7924c4d40988f6dbf0ea5dfe23b8d83c861ddb986cf6546c8e2b32b2b7044f3": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load (0.82) and 60% degraded UEs; reducing users eases congestion, likely boosting demand met far above cost of power increase.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "2713d670114348e7cfbee02314517839f8fc0b94f8ea6599cfe77e61c5da3ccd": {
+  "raw": "{\"action\": \"load_reduce\", \"reason\": \"High load, 40% degraded UEs, low worst\u2011UE throughput; dropping 40% reduces congestion, likely raising average demand met above 90% without cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "fca1d6d310d4550551dc66c74e3a7d7f421333c867233b0b08ee14b86d81104f": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load, 60% degraded UEs, low worst\u2011UE throughput; dropping 40% of UEs will relieve congestion and boost demand\u2011met percentage.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "25326f03b4f5e51ef45e79959624d3d9075a4d35c4b2a28ab84fe673e3b92aab": {
+  "raw": "{\"action\": \"load_reduce\", \"reason\": \"High load (0.883) and low worst\u2011UE throughput (12%) indicate congestion; dropping 40% of UEs should quickly raise average demand met above the 10\u2011point power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "332e081830b99abedab73fe17ccb0d68dc064036d132d0a3e56cf8b25403efbb": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load (0.91) and low worst UE (25%) risk overload; dropping 40% UEs likely restores high demand met (~100%) without cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "226ac13cf6e90cd943b221fca0e0075728442579cf468fce0cad9d584b6a075d": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and poor worst\u2011UE throughput; PF improves fairness and overall demand met without power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "b4aab3784b3d01e922e28249f75f46cb87e6582094ac433f1fade9efeaf4adf9": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load and very low worst\u2011UE throughput; boosting power should raise overall demand met enough to offset the 10\u2011point cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "1826ee46c8dded5abd2041fe8829f2eb8fc9687f4aea521b153755db3d607828": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load (0.85) and 60% degraded UEs; dropping 40% reduces congestion, likely raising average demand met >15% without any cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "90a7d5ac31032864f3ebcf27f2cfc2e9bd0ce94e8c1f19a92b965fc50ab8f988": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and many degraded UEs; PF improves fairness and worst\u2011UE throughput without cost, likely raising overall demand met more than power_up's penalty.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "3017be3bc60ffa66fc92bf5b2cb3c313b06f0318c1b6e03131c52427997999f9": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load, low worst\u2011UE throughput, and many degraded users; 6\u202fdB boost should raise SINR, improve demand met >10% offsetting 10\u2011point cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "389c87628419bc422f3480512eeac5d8e8e1f5b0ed8c669f149dc6ae1f33b9b6": {
+  "raw": "{\n  \"action\": \"no_action\",\n  \"reason\": \"Throughput already high (90%); power_up costs 10 points, sched_change may lower avg throughput, load_reduce harms overall demand served.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "61ca830223496f43e20461be70cb4055c70dec8873f287605915fe978a937a10": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and poor worst\u2011UE throughput; switching to Proportional Fair improves fairness and demand met without incurring power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "3e981475eb995e45e3784dd1d7e1307c7abbe82b9520f68b5686dd19ca798a0f": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"High load and 60% degraded UEs; 6\u202fdB boost should raise throughput well above 74% offsetting 10\u2011point cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "28412b5ee83a4b21ff44437e7a5b9c2dddf593ab1b862343a45e7009dbcdea6a": {
+  "raw": "{\n  \"action\": \"no_action\",\n  \"reason\": \"Current demand met ~90% with high load; power_up cost outweighs modest gain, scheduler change may reduce throughput, load reduction harms overall demand.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "991e25863a03394d8d86e2a91c5c87a9ba086d389464414a86a774c4cd1999c9": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load (0.94) and low worst\u2011UE throughput (38%). Dropping 40% of UEs should boost average demand met well above 72% without cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "806208014797b606d187bbca0e1888d64d6ac09dc07e7d549ca8c0c6e171e76b": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"PF improves fairness, boosts worst UE throughput without cost; likely raises overall demand met more than power_up's 10\u2011point penalty.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "54267be86637dcc7eeef8c27dab598a1baac4adbf08d38ad6f12b21ef5b87b56": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load, loss, and low worst\u2011UE throughput; 6\u202fdB boost likely raises demand met >10\u202f% outweighing 10\u2011point cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "879623acdfd946c78c86ab082b20b4b83c0e85397f6fc45d6dd44b245c8f68a3": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load, low worst\u2011UE throughput and large spread; PF can boost fairness and overall demand met without the 10\u2011point power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "9b4415c7a2971a90b8184df0467520f71c1152c9e9e78b0a8f0f76af617b581d": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load, low worst UE and high spread; PF improves fairness and worst\u2011UE throughput without cost, likely raising average demand met.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "0961a22eb38877f6b9cd47bbf6d32070161a17bdc95510faf2ca552bf6365886": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load and poor worst\u2011UE performance; 6\u202fdB boost likely raises average demand >10\u202f% offsetting power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "751379f05921607f4e760949ff550b5a096d070d8032a0f599bef8b873eab75e": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and 60% degraded UEs; PF improves fairness and worst\u2011UE throughput without cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "bfcc41a84905220b9be755fcf93ab1a752cfdf2549bd0d800dcf8b9f4168b864": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and poor worst\u2011UE throughput; PF improves fairness and likely raises overall demand met without incurring power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "02538b20bfa2b108262d5b3c77d8ef685e14d3c5272b813f3a6a3ad30e203e3c": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and poor worst\u2011UE throughput; switching to PF can boost fairness and overall demand met without incurring power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "8dce86009e7df24b528fa834f9dc832be5acded55afa1f8d596299c7b1eaa348": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and poor fairness; PF improves edge UE throughput without power cost, likely raising overall demand met.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "dee54ff267b4191ef38a7a9d3998f32cd3d70f84a2b18f05bdefe030857d1e5b": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load and poor worst\u2011UE performance; dropping 40% of UEs should boost average demand met well above current 78% without any cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "5f570b4de1301fd0f964d7712191db2b9d5399e1a48186fc5652b2bb41827c19": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load, 60% degraded UEs, low worst\u2011UE throughput; 6\u202fdB boost should raise demand met >10\u202f% offsetting the 10\u2011point cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "04fc65f511322d5b1693d6844efdff364161af6686c8e34ac178706c6ae1692b": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load, many degraded UEs; 6\u202fdB boost likely raises edge SINR and worst\u2011UE throughput enough to offset 10\u2011point power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "b3de1c0fead57de0910d1c33d27e6726569ef8c2c2ac3bcfd23d2fee420e17a2": {
+  "raw": "{\"action\":\"power_up\",\"reason\":\"High load, large degraded fraction, and very low worst\u2011UE throughput; boosting power should markedly improve SINR and overall demand met, outweighing the 10\u2011point cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "b767322645043214a015048a41eacd57e99fb7957245a4f219909bef6983c22c": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load, risk max 1.0; switching to PF improves fairness and worst\u2011UE performance without cost, likely raising overall demand met.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "02679bf5bad2b76931808f898c39d8b10a49101eb7b999118c6112279e6f4be5": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load and low worst\u2011UE throughput; 6\u202fdB boost should raise average demand met above 80% offsetting 10\u2011point cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "5e97be939d925e766de9ed450c82d328e2e52f8cc7f17742bca510dcc0747de3": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load and 60% degraded UEs; boosting power should raise SINR and throughput enough to offset the 10\u2011point cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "d9a11c6704ad8387822a42e09f76862b4382ab0833f6385c5e39e8bca24ea61d": {
+  "raw": "{\"action\": \"no_action\", \"reason\": \"Current throughput ~90% with high SINR; power_up cost exceeds likely gain, scheduler switch may lower average demand met.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "1c0b1d655cd3ea0f0db33651e6c874fa8cb82dd8f4c0836dacc454a50102a654": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load and low worst\u2011UE throughput; power boost likely raises overall demand met >10% offsetting cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "b5cf9c508389e28681c62ddfe0f69c9603db16b757366077fffd86715246b48d": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and poor worst\u2011UE performance indicate unfair scheduling; switching to Proportional Fair should boost overall demand met without power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "3156c83bdeea388c9589c4f40e2c1171649405f5e8d131bfa6fd5472244e8233": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"High load, low worst\u2011UE throughput, high loss and risk; extra 6\u202fdB should boost overall demand met enough to offset 10\u2011point cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "585e63169cda5aeda395b5612ce89950b0a4d3afa3d6f7daf070074923b0d618": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High loss, low worst\u2011UE throughput, and many degraded UEs; extra 6\u202fdB likely boosts SINR and demand met enough to offset 10\u2011point cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "4f1bb6b91e76d1431f770c5d247e5451bd2be926eb4224b02de12ab830c24ce6": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and many degraded UEs; switching to Proportional Fair improves fairness and worst\u2011UE throughput without incurring power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "bef26ebdebe91ed9080645ff958ceffc8bc4f49aeeb83fd8b0c2a4ac10a03cb7": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load, 40% degraded UEs, low worst\u2011UE throughput; dropping 40% of UEs relieves load, likely raising demand met close to 100%.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "ecc119c3321dcab44e718f99d7ef99f25206e5a8847bbf26fe0763daed0cc578": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load, many degraded UEs, low worst\u2011UE throughput; PF improves fairness and likely raises average demand met without incurring power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "31b6413702ebb05e12d4d45d31ceb869820f289f497ec075428442af2a787380": {
+  "raw": "{\"action\": \"load_reduce\", \"reason\": \"High load, 40% degraded UEs, low worst\u2011UE throughput; reducing UEs improves average demand met without cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "3d43cda929c53a9b8f7661fcfcee2fe304d59c45098e15e67396f0d8306bf7e7": {
+  "raw": "{\"action\":\"sched_change\",\"reason\":\"High load and low worst\u2011UE throughput; switching to Proportional Fair improves fairness and overall demand met without any power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "2b3b579e1e4c70d2c8d1e90c576787255a2a78786a8314c19a051f0b114d1bf1": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and poor worst\u2011UE throughput; switching to Proportional Fair improves fairness and overall demand met without incurring power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "b79d92c7ea331d09235a67fe033bab3554f5f6e50f1203a7158ef0b38bbe5499": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and low worst\u2011UE throughput indicate unfair scheduling; switching to Proportional Fair should improve degraded users without power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "32555efe7ece7410e04e4ce7e18071fca67a4793981efa39f194c94bb7eb22e5": {
+  "raw": "{\"action\": \"load_reduce\", \"reason\": \"High load, many degraded UEs, low worst\u2011UE throughput; reducing UEs will quickly raise demand met without cost, outweighing power or scheduler changes.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "d79f5881440a8bb2612e5380ff7c5fdd696a6a1c0e29c27172dfe616812a2455": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and poor fairness; PF improves worst\u2011UE throughput without cost, likely raising overall demand met above power\u2011up benefit.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "87c884010db4c426aec6b11ca710fe912c26f6169c258727f73195fd9f0386a4": {
+  "raw": "{\"action\":\"power_up\",\"reason\":\"High load, low worst\u2011UE throughput and many degraded users; 6\u202fdB boost should raise average demand well above 70% offsetting the 10\u2011point cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "5bc817030cfa76ac5b12f758a0006374d35571597aa5790063ae249978ec34a0": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load (0.91) limits throughput; dropping 40% of UEs should raise average demand met well above current 90% without any cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "218240a900f087dafdbee291a26ecb6a9451a5eddb7dc46e70f393161dbfa49b": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"High load, many degraded UEs, low worst\u2011UE throughput; 6\u202fdB boost likely raises demand met >10% offsetting the 10\u2011point cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "10a41456422f6b0fcaf8c1511eb28fc3fc55a9f2b271260b844a323dfbfd532a": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load (0.96) and risk max 1.0; dropping 40% UEs should raise demand\u2011met % toward 100% without cost, outweighing other options.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "d5c6066a1c8447ec7b81c964c7543915d9c0135c1ea8c094ff64bac96ed818f6": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"PF improves fairness, boosts low\u2011UE throughput and overall demand met without cost, likely outweighing power\u2011up benefit.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "d19f56781e8c3959b7908cd0dca768d4de8a75e204f5f11f985bca5f730708da": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and extreme unfairness; PF will boost low\u2011SINR UEs, improve worst\u2011case throughput and overall demand met without any power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "1aa301d63dac7a6be311f8c2323a0993a5ea502d1ec7ef1a916f3d53bd3a4b97": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load, low throughput, high loss; 6\u202fdB boost should raise SINR and demand met well above 10\u2011point cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "8f5db5ec8032366f45b2984dc3537d409f89f73cf99d810ae70d493ccf555cd4": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and poor worst\u2011UE throughput; PF improves fairness and demand met without power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "bd5101132c49778bccae2377240f0ac0dea148845ee44f6161185e88c14218c4": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load, 60% degraded UEs, low worst\u2011UE throughput; dropping 40% of UEs will relieve congestion, boost demand met without any power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "71f41810dc4d45f9d401dc41c6f04c606951a0e5ab21157a6c0433bd994481ab": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load and poor worst\u2011UE throughput; extra 6\u202fdB should boost SINR and demand met enough to outweigh the 10\u2011point cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "dfbe8d4666163ce2d4b76cf0c3cc835dfb7e0850dd16e433c4ce2b6cfcc244ce": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load and 40% degraded UEs; reducing active UEs will relieve congestion, likely raising demand met well above current 71% without any cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "909963b3066d33dac732b558ecc1cfceaf35fdd88905f9ac8da40b9999c91876": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load, low worst\u2011UE throughput and fairness; PF improves degraded UEs without cost, likely raising average demand met more than power_up's penalty.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "5785524bc19f19944fadb596737459aa9486f74ec88586a958eea3404dd46d98": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load, low worst\u2011UE throughput and many degraded users; extra 6\u202fdB likely raises overall demand met >10\u202f% to offset power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "7a1b0705915d8457e8b4d75d1e0d8d3fddcb02b6a63247ea24583afdda8aefc6": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"40% of UEs are degraded; disconnecting them likely raises average demand met substantially without any power cost, maximizing utility.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "393cf99e76a62e53f6f977df8560674b0e7f1063eb0d6ffe1ea3341ba1dd03a3": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and poor worst\u2011UE performance; switching to Proportional Fair improves fairness and likely raises overall demand met without any cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "c5574364719bcb7745feb60fc247f979fe7311c626be6a9da6cb0269cde64c14": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and 40% degraded UEs; MaxC/I harms fairness. Switching to PF should boost worst\u2011UE throughput and overall demand met without cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "6335286a2cf717947289a2f194eaee6e67db3c391aff03ba3bbaadd9686cc3d1": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and 40% degraded UEs; PF improves fairness and worst\u2011UE throughput, likely raising average demand met without incurring power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "a25c79f744cdd60d479080dcc29463ed83aedc0b92e2f3d05462a29b4276706d": {
+  "raw": "{\"action\":\"sched_change\",\"reason\":\"High load and poor fairness; switching to Proportional Fair improves worst\u2011UE throughput and overall demand met without incurring power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "55cef23f982a8d054153bcdf82d2a4254a7271887b23ca0e98ec48f5e08a2829": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load (0.878) and low worst\u2011UE throughput (25%) indicate many users are degraded; dropping 40% of UEs should boost average demand met without any cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "8b3903a44e1ddb1d75e2c0e583bbc94da6725f8f225d9f3005f15b0fb532ee7b": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and many degraded UEs; switching to Proportional Fair improves fairness and worst\u2011UE throughput without cost, likely raising demand met >7%.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "1b91be6c292565f4d50e0d01a478e5018cf7d40e10e41426f09100d8e6610f2b": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and many degraded UEs; PF improves fairness and worst\u2011UE throughput, likely raising overall demand met without power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "e47ff2485f6e5933c08662d379ffafeee4a9035e9caf772cedae965c9acabb6c": {
+  "raw": "{\"action\":\"sched_change\",\"reason\":\"High load and low worst\u2011UE throughput; PF improves fairness and demand met without power cost, likely raising average demand above current 71%.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "b01d0674a4742f8610b8e14888b883d9197cf554e92a56d9611f2fa39903cf71": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and poor worst\u2011UE performance; PF improves fairness and worst\u2011UE throughput without power cost, likely raising overall demand met.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "4398889464f8c8f2bd8e829c6b9f2b096c49fa00e9d19b7385e46352c9f8d8ae": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load, low worst\u2011UE throughput and large spread indicate unfair scheduling; switching to Proportional Fair should boost overall demand met without power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "611645b7652144cb6798b49620e8b92b3cb43d48c9cbb2f670e0e54e49bf1f8f": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load, 40% degraded UEs, low worst\u2011UE throughput; 6\u202fdB boost likely raises SINR and demand met >10% offsetting power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "cd48652e5fbb6ef396ee126490d5f5c2ee6c4b1ba53034b36dc8071f68b9dbce": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load, low worst\u2011UE throughput and fairness; PF improves demand met without power cost, likely raising utility.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "231a8af2946c5868946d3c4fb42f4505e277437ebf469556c22077730bd90619": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load and 40% degraded UEs; dropping 2 UEs will relieve congestion, likely raising average demand met to ~95% without any power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "68a0690c283986b27d1f545cde6450558c404e4dbbde3e2549bd2e9831320b79": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load, low worst\u2011UE throughput and fairness; switching to Proportional Fair improves degraded users without any cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "4e0da65501a6d3ec096a9e32f068d46ef3874ee54bd5c07daeecd853d81ce6ab": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load, low throughput and loss; extra 6\u202fdB likely raises demand met >10\u202f% offsetting power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "98b735c1ae142b352f976ee6a2caa31aefd456fc9b22e6e544501d90befb32f3": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and very low worst\u2011UE throughput; switching to Proportional Fair improves fairness and edge performance without incurring power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "2dbd25b0af51ec17a2b29b0d4bbcd44028594013eac6fbc3814a796f2df46add": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and very low worst\u2011UE throughput; switching to Proportional Fair improves fairness and worst\u2011case demand without incurring power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "4c8c3144b26d9923f809fc60a96d4e0a5cdf79feb67ff10a14365a3337d759a7": {
+  "raw": "{\"action\":\"sched_change\",\"reason\":\"High load and low worst\u2011UE throughput; switching to Proportional Fair improves fairness and overall demand without incurring power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "26015ba8d79253a23119ddafada3b4e177b830d628fc2df64bf64b69b25a3b51": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and 20% degraded UEs; switching to Proportional Fair improves fairness and worst\u2011UE throughput without incurring power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "1dbf5c5d9021b1c10c6a20e7581f31305b4923ca936293082ff322e3ced4f1ee": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and poor fairness; PF improves worst\u2011UE throughput and overall demand met without power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "3474df8bf204d26f2ba8644a48126797e42f446718d1394f9c9dbf1197e74a92": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and low worst\u2011UE throughput; switching to Proportional Fair improves fairness and demand met without any power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "8c899cdba2e68f5c3598091618908cbee5df04cb38b4644472449a6bb3b3a8bc": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and 60% degraded UEs; switching to Proportional Fair improves fairness and worst\u2011UE throughput without cost, likely raising overall demand met. \"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "fedef8350871a44b2437d8a2ab554db01751ec75a5a6d04f82ec7925c2100650": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load, many degraded UEs, and low worst\u2011UE throughput suggest fairness improvement will raise overall demand met without power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "0386df1758eb49d73d92d962f489934cb3c8c06c4f732740b9b0760be14f84d9": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and degraded UEs; PF improves fairness, likely raising average demand met without power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "f2104b2d046db5f122d42c75e24b703e5bcc630b34ee8753369f9825118442d1": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and poor worst\u2011UE performance; PF improves fairness and demand met without power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "b5297f76411209726d12ed088a64d73f4b4553013729341722df56b87f8d9ca9": {
+  "raw": "{\"action\": \"load_reduce\", \"reason\": \"High load, large degradation, and low worst\u2011UE throughput; dropping 40% of UEs will relieve congestion and likely raise average demand met well above current 69%.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "9ab489273f4ebadd433d87e4b7b33f8524a38f990ff78b8b625c18651b4fa518": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and 60% degraded UEs; MaxC/I starves low\u2011SINR users. Switching to PF improves fairness and worst\u2011UE throughput without any power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "47d00fd1175575134af3ee37ec8ec479fb2e2cb453b965de6875f45777fb1079": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load, modest throughput; PF improves fairness and edge UE performance without cost, likely raising average demand met.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "017940c0152606ca857ef9d225e3b8e76276dbe7a327b9b18a55f43d9b71ecd7": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load, many degraded UEs, low worst\u2011UE throughput; switching to Proportional Fair improves fairness and overall demand without incurring power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "d7966a016329a4dd43caf111613e42115a8a8ca047644b3c03ce08062ae66b06": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and many degraded UEs; PF improves fairness and worst\u2011UE throughput without power cost, likely raising overall demand met more than power_up.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "c1354f8332e0a1ab822a36b32cae5202e297ea0234fd12ca9ca258861f6665a1": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and low worst\u2011UE throughput; PF improves fairness and overall demand met without power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "ad6de6649336720cf7f0c10894136f40ca5fd10d3f1c038cbc4d2866c6a56a28": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load and 60% degraded UEs; power boost should raise SINR and throughput enough to offset 10\u2011point cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "12dd5c37281f073d9eac79c1400e992b029c5aa18d1c559eb7d26b92f4083815": {
+  "raw": "{\"action\": \"load_reduce\", \"reason\": \"High load and 40% degraded UEs; dropping 40% of UEs will relieve congestion, boosting average demand met without any power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "a849ff0857859ce570076ee8f638f08dc3eb9f42d14192702a8cebc4f2823264": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and poor worst\u2011UE performance; switching to Proportional Fair should boost fairness and overall demand met without incurring power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "fec02b80625475254e1faa097107579cff908a09414326d6bb5a7cec9125321d": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and poor worst\u2011UE performance; switching to Proportional Fair improves fairness and likely raises average demand met without incurring power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "71172ca0e60649263db44875d73fc6c681faae39f85735158fa0c74c0b13c2d1": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load, low worst\u2011UE throughput and high risk; switching to PF improves fairness and overall demand met without power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "81cde069500c61c894929ee28d941ba55e5b8bc55959064e90516dda3ccfc146": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load, many degraded UEs, worst UE <50%; extra 6\u202fdB likely boosts SINR, reduces loss, improves demand met enough to offset 10\u2011point cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "d563518701b71c229088de2fc88f969a950300b3c9806dba79fa55f1884594c8": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and poor fairness; PF improves worst\u2011UE throughput and overall demand met without cost, addressing low throughput and high loss.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "a333ffffa90d8849ddff8b420f5ba51a9e608e10d1d61dfe072a60d8f1428b8f": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load, low worst\u2011UE throughput and fairness; switching to Proportional Fair improves degraded users without power cost, likely raising overall demand met.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "8a38bcf93d2004ca61fe1ed212939bc1b2735eda23033d79dc58d6d5260d1021": {
+  "raw": "{\n  \"action\": \"no_action\",\n  \"reason\": \"SINR and throughput already high; power cost outweighs marginal gain, scheduler change unnecessary, load is high but manageable.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "9569b3780d5d710bf91d57de935fba6b5ca94f40a379ba8591bd760f90bdd4fc": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"High load, many degraded UEs; 6\u202fdB boost likely raises SINR and throughput substantially, outweighing 10\u2011point cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "f9258a0f27f70af4026de155b08191f321569faabfc06795c3e3a823947cc39e": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and many degraded UEs; PF improves fairness and worst\u2011UE throughput without cost, likely raising overall demand met.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "0039cd9a6c58de1136c987da9f62719471154cfc6b1c49fc589f2c8a567d63ec": {
+  "raw": "{\n  \"action\": \"no_action\",\n  \"reason\": \"High SINR and throughput already; power_up cost outweighs marginal gain, scheduler switch may reduce average demand met.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "fb09d9b96b7a2d7d8f96183c44a27dc7291f18b0c34fa862b0b94326ddeba56e": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load, low worst\u2011UE throughput; PF improves fairness, raising average demand met without power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "787711a2a4c0a7dfde18e4fc0ecdb413349c1b963861b94ad61d8da7a078e7ed": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and poor worst\u2011UE performance; switching to Proportional Fair improves fairness and likely raises overall demand met without incurring power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "bc4e1ad649e339c0d3585ec350dd96510bfb430b57a76f4e058af018717cbd53": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High loss and degraded UEs; power boost should raise SINR and throughput enough to offset 10\u2011point cost, improving average demand met.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "3d2c1556d52ceea69c7810e9d4a99aca1c88638985c68eb558af29ca612db004": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"High load, low throughput, and many degraded UEs; 6\u202fdB boost should raise SINR and demand met well above 10\u2011point cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "b84e20efb9dffdc9693cc9c2d470c5b8a62892071db5cd9b304bd961e0c938aa": {
+  "raw": "{\"action\": \"power_up\", \"reason\": \"High load, many degraded UEs, low worst\u2011UE throughput; 6\u202fdB boost likely raises average demand >10% offsetting 10\u2011point cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "0132bdffcc5f044a9ee32cac34c076d77503e637c90e70f5704dc3149d8c1ab5": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and poor worst\u2011UE throughput; PF improves fairness and can raise overall demand met without power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "7c045e3f3908f203f1b37c3f43f712f264a05e1ea31dd6eb37da26bc398c11a5": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and 60% degraded UEs; PF improves fairness and worst\u2011UE throughput without cost, likely raising overall demand met.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "304fc0230b13c693d6c6f7db92a887fcb97a3a6c83dd00e21228e47992d3dd08": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and low worst\u2011UE throughput; switching to Proportional Fair can boost fairness and overall demand met without any power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "9788da646a8427aba3384cc6a2225d4cc990117b5ec621fc79a866c269318ba4": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and poor fairness; switching to Proportional Fair improves worst\u2011UE throughput without cost, likely raising overall demand met above power\u2011up benefit.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "4766d2bcc7791e68a974880235584a71d058e44050d606eb1b931cead439c1c1": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and low worst\u2011UE throughput; switching to Proportional Fair should boost fairness and overall demand met without incurring power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "aaf43d8272ea9ada183802b5f973a8a113b4018958153b29243ee250e5a9ffa9": {
+  "raw": "{\n  \"action\": \"load_reduce\",\n  \"reason\": \"High load (85%) and 60% degraded UEs; dropping 40% of UEs should relieve congestion and boost demand\u2011met percentage without any cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "d1bbebe2170222b8bf11afc19e673a829c7f368d5ac91f21ad6ce22f70c6ccc9": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and poor fairness (worst UE 23%); switching to Proportional Fair improves equity and overall demand met without incurring power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "f96b8847056f7237437e3a3bb99ad9db67072157369a31ce682cc38cc9db9f5b": {
+  "raw": "{\"action\": \"sched_change\", \"reason\": \"High load and low worst\u2011UE throughput; PF improves fairness and average demand met without incurring power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "4c4bc03480d58f3db6763f761302feab6c0e7911a39d55c5c7d76ab72c90094b": {
+  "raw": "{\n  \"action\": \"no_action\",\n  \"reason\": \"High SINR and CQI already yield ~90% demand met; power up costs 10 points, scheduler change may lower throughput, load reduction unnecessary.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "4722423fa432e87e01d40d07cadd0105be81b19fe18da71d6e4c614eebcc6b09": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load and 60% degraded UEs; boosting power should raise throughput >10% offsetting the 10\u2011point cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "b77abfab4936569418503a89d368c6d9a0d7c0e4e2804edfc09ef2199d957ced": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and low worst\u2011UE throughput; switching to Proportional Fair improves fairness and demand met without incurring power cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "6fcf60e2173aa4c665f9f2c92805e72649acadaf4b9cd9c325d0848dea9710eb": {
+  "raw": "{\n  \"action\": \"sched_change\",\n  \"reason\": \"High load and poor fairness; switching to Proportional Fair should boost overall demand met without cost, outweighing power\u2011up benefit.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "45f669451a88edf8fbefc8debec28b62216094bd8d213e35346fdaa59ec5d808": {
+  "raw": "{\"action\":\"sched_change\",\"reason\":\"High load, low worst\u2011UE throughput and high variance; switching to Proportional Fair improves fairness and overall demand met without any power cost.\"}",
+  "model": "openai/gpt-oss-120b"
+ },
+ "5aed5fcaff0235122c2a24cc2fde7b05fda14532f1df117bc4a6aca99c386ff9": {
+  "raw": "{\n  \"action\": \"power_up\",\n  \"reason\": \"High load, 60% degraded UEs, low worst\u2011UE throughput; extra 6\u202fdB likely boosts SINR and demand met enough to offset 10\u2011point cost.\"\n}",
+  "model": "openai/gpt-oss-120b"
+ }
+}

@@ -1,0 +1,553 @@
+config_id,seed,pair_id,lam,advisor,action,source,reason,raw
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,0,rules,power_up,,,
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,0,rules,power_up,,,
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,0,rules,power_up,,,
+n10_static_overload,0,n10_static_overload_s0,0,rules,power_up,,,
+n10_static_overload,1,n10_static_overload_s1,0,rules,power_up,,,
+n10_static_overload,2,n10_static_overload_s2,0,rules,power_up,,,
+n10_vehicular_overload,0,n10_vehicular_overload_s0,0,rules,power_up,,,
+n10_vehicular_overload,1,n10_vehicular_overload_s1,0,rules,power_up,,,
+n10_vehicular_overload,2,n10_vehicular_overload_s2,0,rules,power_up,,,
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,0,rules,no_action,,,
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,0,rules,power_up,,,
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,0,rules,power_up,,,
+n5_static_overload,0,n5_static_overload_s0,0,rules,power_up,,,
+n5_static_overload,1,n5_static_overload_s1,0,rules,power_up,,,
+n5_static_overload,2,n5_static_overload_s2,0,rules,power_up,,,
+n5_vehicular_overload,0,n5_vehicular_overload_s0,0,rules,power_up,,,
+n5_vehicular_overload,1,n5_vehicular_overload_s1,0,rules,power_up,,,
+n5_vehicular_overload,2,n5_vehicular_overload_s2,0,rules,power_up,,,
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,0,always_power_up,power_up,,,
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,0,always_power_up,power_up,,,
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,0,always_power_up,power_up,,,
+n10_static_overload,0,n10_static_overload_s0,0,always_power_up,power_up,,,
+n10_static_overload,1,n10_static_overload_s1,0,always_power_up,power_up,,,
+n10_static_overload,2,n10_static_overload_s2,0,always_power_up,power_up,,,
+n10_vehicular_overload,0,n10_vehicular_overload_s0,0,always_power_up,power_up,,,
+n10_vehicular_overload,1,n10_vehicular_overload_s1,0,always_power_up,power_up,,,
+n10_vehicular_overload,2,n10_vehicular_overload_s2,0,always_power_up,power_up,,,
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,0,always_power_up,power_up,,,
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,0,always_power_up,power_up,,,
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,0,always_power_up,power_up,,,
+n5_static_overload,0,n5_static_overload_s0,0,always_power_up,power_up,,,
+n5_static_overload,1,n5_static_overload_s1,0,always_power_up,power_up,,,
+n5_static_overload,2,n5_static_overload_s2,0,always_power_up,power_up,,,
+n5_vehicular_overload,0,n5_vehicular_overload_s0,0,always_power_up,power_up,,,
+n5_vehicular_overload,1,n5_vehicular_overload_s1,0,always_power_up,power_up,,,
+n5_vehicular_overload,2,n5_vehicular_overload_s2,0,always_power_up,power_up,,,
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,0,always_no_action,no_action,,,
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,0,always_no_action,no_action,,,
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,0,always_no_action,no_action,,,
+n10_static_overload,0,n10_static_overload_s0,0,always_no_action,no_action,,,
+n10_static_overload,1,n10_static_overload_s1,0,always_no_action,no_action,,,
+n10_static_overload,2,n10_static_overload_s2,0,always_no_action,no_action,,,
+n10_vehicular_overload,0,n10_vehicular_overload_s0,0,always_no_action,no_action,,,
+n10_vehicular_overload,1,n10_vehicular_overload_s1,0,always_no_action,no_action,,,
+n10_vehicular_overload,2,n10_vehicular_overload_s2,0,always_no_action,no_action,,,
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,0,always_no_action,no_action,,,
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,0,always_no_action,no_action,,,
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,0,always_no_action,no_action,,,
+n5_static_overload,0,n5_static_overload_s0,0,always_no_action,no_action,,,
+n5_static_overload,1,n5_static_overload_s1,0,always_no_action,no_action,,,
+n5_static_overload,2,n5_static_overload_s2,0,always_no_action,no_action,,,
+n5_vehicular_overload,0,n5_vehicular_overload_s0,0,always_no_action,no_action,,,
+n5_vehicular_overload,1,n5_vehicular_overload_s1,0,always_no_action,no_action,,,
+n5_vehicular_overload,2,n5_vehicular_overload_s2,0,always_no_action,no_action,,,
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,0,random_draw,load_reduce,,,
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,0,random_draw,sched_change,,,
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,0,random_draw,sched_change,,,
+n10_static_overload,0,n10_static_overload_s0,0,random_draw,power_up,,,
+n10_static_overload,1,n10_static_overload_s1,0,random_draw,power_up,,,
+n10_static_overload,2,n10_static_overload_s2,0,random_draw,no_action,,,
+n10_vehicular_overload,0,n10_vehicular_overload_s0,0,random_draw,no_action,,,
+n10_vehicular_overload,1,n10_vehicular_overload_s1,0,random_draw,no_action,,,
+n10_vehicular_overload,2,n10_vehicular_overload_s2,0,random_draw,no_action,,,
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,0,random_draw,load_reduce,,,
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,0,random_draw,sched_change,,,
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,0,random_draw,load_reduce,,,
+n5_static_overload,0,n5_static_overload_s0,0,random_draw,sched_change,,,
+n5_static_overload,1,n5_static_overload_s1,0,random_draw,sched_change,,,
+n5_static_overload,2,n5_static_overload_s2,0,random_draw,load_reduce,,,
+n5_vehicular_overload,0,n5_vehicular_overload_s0,0,random_draw,sched_change,,,
+n5_vehicular_overload,1,n5_vehicular_overload_s1,0,random_draw,sched_change,,,
+n5_vehicular_overload,2,n5_vehicular_overload_s2,0,random_draw,sched_change,,,
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,0,llm,power_up,cache,"High load and 40% degraded UEs; free 6 dB boost will raise SINR, improve worst‑UE throughput and overall demand met.","{""action"": ""power_up"", ""reason"": ""High load and 40% degraded UEs; free 6 dB boost will raise SINR, improve worst‑UE throughput and overall demand met.""}"
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,0,llm,power_up,cache,"High load, low worst‑UE throughput, and many degraded UEs; free 6 dB boost should raise SINR and CQI, improving overall and worst‑case demand met.","{""action"": ""power_up"", ""reason"": ""High load, low worst‑UE throughput, and many degraded UEs; free 6 dB boost should raise SINR and CQI, improving overall and worst‑case demand met.""}"
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,0,llm,power_up,cache,High load and poor worst‑UE throughput; free 6 dB boost should raise SINR and overall demand met without cost.,"{
+  ""action"": ""power_up"",
+  ""reason"": ""High load and poor worst‑UE throughput; free 6 dB boost should raise SINR and overall demand met without cost.""
+}"
+n10_static_overload,0,n10_static_overload_s0,0,llm,power_up,cache,High load and low worst‑UE throughput; free 6 dB boost should raise SINR and improve overall demand met without cost.,"{
+  ""action"": ""power_up"",
+  ""reason"": ""High load and low worst‑UE throughput; free 6 dB boost should raise SINR and improve overall demand met without cost.""
+}"
+n10_static_overload,1,n10_static_overload_s1,0,llm,power_up,cache,Free power boost; high load and low worst‑UE throughput suggest higher SINR will improve overall and degraded users' demand met.,"{""action"": ""power_up"", ""reason"": ""Free power boost; high load and low worst‑UE throughput suggest higher SINR will improve overall and degraded users' demand met.""}"
+n10_static_overload,2,n10_static_overload_s2,0,llm,power_up,cache,"Free 6 dB boost can improve edge UE SINR, raising worst‑UE throughput and overall demand met without cost.","{
+  ""action"": ""power_up"",
+  ""reason"": ""Free 6 dB boost can improve edge UE SINR, raising worst‑UE throughput and overall demand met without cost.""
+}"
+n10_vehicular_overload,0,n10_vehicular_overload_s0,0,llm,power_up,cache,"Zero cost power boost can improve SINR for many degraded UEs, raising overall demand met and worst‑UE performance.","{""action"": ""power_up"", ""reason"": ""Zero cost power boost can improve SINR for many degraded UEs, raising overall demand met and worst‑UE performance.""}"
+n10_vehicular_overload,1,n10_vehicular_overload_s1,0,llm,power_up,cache,"High load, 80% degraded UEs, low throughput; free 6 dB boost should improve SINR and overall demand met.","{""action"": ""power_up"", ""reason"": ""High load, 80% degraded UEs, low throughput; free 6 dB boost should improve SINR and overall demand met.""}"
+n10_vehicular_overload,2,n10_vehicular_overload_s2,0,llm,power_up,cache,"High load, low worst‑UE throughput, and free 6 dB boost should raise SINR and improve overall demand met.","{
+  ""action"": ""power_up"",
+  ""reason"": ""High load, low worst‑UE throughput, and free 6 dB boost should raise SINR and improve overall demand met.""
+}"
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,0,llm,power_up,cache,"High load with some risk; free 6 dB boost can raise SINR for edge UEs, likely increasing demand met without cost.","{""action"": ""power_up"", ""reason"": ""High load with some risk; free 6 dB boost can raise SINR for edge UEs, likely increasing demand met without cost.""}"
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,0,llm,power_up,cache,"High load, 60% degraded UEs, low worst‑UE throughput; free 6 dB boost should raise SINR and improve overall demand met.","{""action"": ""power_up"", ""reason"": ""High load, 60% degraded UEs, low worst‑UE throughput; free 6 dB boost should raise SINR and improve overall demand met.""}"
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,0,llm,power_up,cache,"Free 6 dB boost improves SINR and loss, likely raising throughput for many degraded UEs and increasing overall demand met.","{
+  ""action"": ""power_up"",
+  ""reason"": ""Free 6 dB boost improves SINR and loss, likely raising throughput for many degraded UEs and increasing overall demand met.""
+}"
+n5_static_overload,0,n5_static_overload_s0,0,llm,power_up,cache,"High load (95.8%) with good SINR; power_up is free and will boost capacity, likely raising average demand met and reducing risk of outages.","{""action"": ""power_up"", ""reason"": ""High load (95.8%) with good SINR; power_up is free and will boost capacity, likely raising average demand met and reducing risk of outages.""}"
+n5_static_overload,1,n5_static_overload_s1,0,llm,power_up,cache,"Free power boost improves SINR, raising throughput and worst‑UE performance under high load.","{""action"": ""power_up"", ""reason"": ""Free power boost improves SINR, raising throughput and worst‑UE performance under high load.""}"
+n5_static_overload,2,n5_static_overload_s2,0,llm,power_up,cache,High load and very low worst‑UE throughput; free 6 dB boost should improve SINR and raise demand met for edge users.,"{
+  ""action"": ""power_up"",
+  ""reason"": ""High load and very low worst‑UE throughput; free 6 dB boost should improve SINR and raise demand met for edge users.""
+}"
+n5_vehicular_overload,0,n5_vehicular_overload_s0,0,llm,power_up,cache,"Free 6 dB boost improves SINR and reduces loss, likely raising overall throughput and meeting demand under high load and degraded UE fraction.","{""action"": ""power_up"", ""reason"": ""Free 6 dB boost improves SINR and reduces loss, likely raising overall throughput and meeting demand under high load and degraded UE fraction.""}"
+n5_vehicular_overload,1,n5_vehicular_overload_s1,0,llm,power_up,cache,"Free power boost will raise SINR, reduce loss and improve throughput under high load, likely increasing demand met without any cost.","{""action"": ""power_up"", ""reason"": ""Free power boost will raise SINR, reduce loss and improve throughput under high load, likely increasing demand met without any cost.""}"
+n5_vehicular_overload,2,n5_vehicular_overload_s2,0,llm,power_up,cache,"Free power boost can raise SINR for many degraded UEs, likely improving overall throughput and worst‑UE performance under high load.","{""action"": ""power_up"", ""reason"": ""Free power boost can raise SINR for many degraded UEs, likely improving overall throughput and worst‑UE performance under high load.""}"
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,5,rules,power_up,,,
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,5,rules,power_up,,,
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,5,rules,power_up,,,
+n10_static_overload,0,n10_static_overload_s0,5,rules,power_up,,,
+n10_static_overload,1,n10_static_overload_s1,5,rules,power_up,,,
+n10_static_overload,2,n10_static_overload_s2,5,rules,power_up,,,
+n10_vehicular_overload,0,n10_vehicular_overload_s0,5,rules,power_up,,,
+n10_vehicular_overload,1,n10_vehicular_overload_s1,5,rules,power_up,,,
+n10_vehicular_overload,2,n10_vehicular_overload_s2,5,rules,power_up,,,
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,5,rules,no_action,,,
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,5,rules,power_up,,,
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,5,rules,power_up,,,
+n5_static_overload,0,n5_static_overload_s0,5,rules,power_up,,,
+n5_static_overload,1,n5_static_overload_s1,5,rules,power_up,,,
+n5_static_overload,2,n5_static_overload_s2,5,rules,power_up,,,
+n5_vehicular_overload,0,n5_vehicular_overload_s0,5,rules,power_up,,,
+n5_vehicular_overload,1,n5_vehicular_overload_s1,5,rules,power_up,,,
+n5_vehicular_overload,2,n5_vehicular_overload_s2,5,rules,power_up,,,
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,5,always_power_up,power_up,,,
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,5,always_power_up,power_up,,,
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,5,always_power_up,power_up,,,
+n10_static_overload,0,n10_static_overload_s0,5,always_power_up,power_up,,,
+n10_static_overload,1,n10_static_overload_s1,5,always_power_up,power_up,,,
+n10_static_overload,2,n10_static_overload_s2,5,always_power_up,power_up,,,
+n10_vehicular_overload,0,n10_vehicular_overload_s0,5,always_power_up,power_up,,,
+n10_vehicular_overload,1,n10_vehicular_overload_s1,5,always_power_up,power_up,,,
+n10_vehicular_overload,2,n10_vehicular_overload_s2,5,always_power_up,power_up,,,
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,5,always_power_up,power_up,,,
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,5,always_power_up,power_up,,,
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,5,always_power_up,power_up,,,
+n5_static_overload,0,n5_static_overload_s0,5,always_power_up,power_up,,,
+n5_static_overload,1,n5_static_overload_s1,5,always_power_up,power_up,,,
+n5_static_overload,2,n5_static_overload_s2,5,always_power_up,power_up,,,
+n5_vehicular_overload,0,n5_vehicular_overload_s0,5,always_power_up,power_up,,,
+n5_vehicular_overload,1,n5_vehicular_overload_s1,5,always_power_up,power_up,,,
+n5_vehicular_overload,2,n5_vehicular_overload_s2,5,always_power_up,power_up,,,
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,5,always_no_action,no_action,,,
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,5,always_no_action,no_action,,,
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,5,always_no_action,no_action,,,
+n10_static_overload,0,n10_static_overload_s0,5,always_no_action,no_action,,,
+n10_static_overload,1,n10_static_overload_s1,5,always_no_action,no_action,,,
+n10_static_overload,2,n10_static_overload_s2,5,always_no_action,no_action,,,
+n10_vehicular_overload,0,n10_vehicular_overload_s0,5,always_no_action,no_action,,,
+n10_vehicular_overload,1,n10_vehicular_overload_s1,5,always_no_action,no_action,,,
+n10_vehicular_overload,2,n10_vehicular_overload_s2,5,always_no_action,no_action,,,
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,5,always_no_action,no_action,,,
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,5,always_no_action,no_action,,,
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,5,always_no_action,no_action,,,
+n5_static_overload,0,n5_static_overload_s0,5,always_no_action,no_action,,,
+n5_static_overload,1,n5_static_overload_s1,5,always_no_action,no_action,,,
+n5_static_overload,2,n5_static_overload_s2,5,always_no_action,no_action,,,
+n5_vehicular_overload,0,n5_vehicular_overload_s0,5,always_no_action,no_action,,,
+n5_vehicular_overload,1,n5_vehicular_overload_s1,5,always_no_action,no_action,,,
+n5_vehicular_overload,2,n5_vehicular_overload_s2,5,always_no_action,no_action,,,
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,5,random_draw,sched_change,,,
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,5,random_draw,load_reduce,,,
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,5,random_draw,no_action,,,
+n10_static_overload,0,n10_static_overload_s0,5,random_draw,load_reduce,,,
+n10_static_overload,1,n10_static_overload_s1,5,random_draw,power_up,,,
+n10_static_overload,2,n10_static_overload_s2,5,random_draw,sched_change,,,
+n10_vehicular_overload,0,n10_vehicular_overload_s0,5,random_draw,sched_change,,,
+n10_vehicular_overload,1,n10_vehicular_overload_s1,5,random_draw,power_up,,,
+n10_vehicular_overload,2,n10_vehicular_overload_s2,5,random_draw,load_reduce,,,
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,5,random_draw,no_action,,,
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,5,random_draw,power_up,,,
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,5,random_draw,power_up,,,
+n5_static_overload,0,n5_static_overload_s0,5,random_draw,sched_change,,,
+n5_static_overload,1,n5_static_overload_s1,5,random_draw,power_up,,,
+n5_static_overload,2,n5_static_overload_s2,5,random_draw,no_action,,,
+n5_vehicular_overload,0,n5_vehicular_overload_s0,5,random_draw,no_action,,,
+n5_vehicular_overload,1,n5_vehicular_overload_s1,5,random_draw,no_action,,,
+n5_vehicular_overload,2,n5_vehicular_overload_s2,5,random_draw,no_action,,,
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,5,llm,sched_change,cache,"High load and low worst‑UE throughput; PF improves fairness and demand met without cost, likely raising overall throughput more than power increase.","{""action"": ""sched_change"", ""reason"": ""High load and low worst‑UE throughput; PF improves fairness and demand met without cost, likely raising overall throughput more than power increase.""}"
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,5,llm,load_reduce,cache,High load (0.892) and 60% degraded UEs; reducing active UEs will markedly improve demand met without any power cost.,"{""action"": ""load_reduce"", ""reason"": ""High load (0.892) and 60% degraded UEs; reducing active UEs will markedly improve demand met without any power cost.""}"
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,5,llm,sched_change,cache,"High load, low worst‑UE throughput and large spread indicate unfair scheduling; switching to Proportional Fair should boost degraded UEs and overall demand met without cost.","{""action"": ""sched_change"", ""reason"": ""High load, low worst‑UE throughput and large spread indicate unfair scheduling; switching to Proportional Fair should boost degraded UEs and overall demand met without cost.""}"
+n10_static_overload,0,n10_static_overload_s0,5,llm,sched_change,cache,"High load and low worst‑UE throughput; PF improves fairness and cell‑edge rates without cost, likely raising overall demand met.","{""action"": ""sched_change"", ""reason"": ""High load and low worst‑UE throughput; PF improves fairness and cell‑edge rates without cost, likely raising overall demand met.""}"
+n10_static_overload,1,n10_static_overload_s1,5,llm,sched_change,cache,"High load and fairness issues; PF improves worst UE throughput and overall demand met without cost, likely raising average above current 70%.","{""action"": ""sched_change"", ""reason"": ""High load and fairness issues; PF improves worst UE throughput and overall demand met without cost, likely raising average above current 70%.""}"
+n10_static_overload,2,n10_static_overload_s2,5,llm,sched_change,cache,High load and low worst‑UE throughput; switching to PF improves fairness and overall demand met without any power cost.,"{
+  ""action"": ""sched_change"",
+  ""reason"": ""High load and low worst‑UE throughput; switching to PF improves fairness and overall demand met without any power cost.""
+}"
+n10_vehicular_overload,0,n10_vehicular_overload_s0,5,llm,power_up,cache,High load and many degraded UEs; boosting power should raise SINR and throughput enough to offset the 5‑point cost.,"{""action"": ""power_up"", ""reason"": ""High load and many degraded UEs; boosting power should raise SINR and throughput enough to offset the 5‑point cost.""}"
+n10_vehicular_overload,1,n10_vehicular_overload_s1,5,llm,power_up,cache,"High load, many degraded UEs; 6 dB boost should raise SINR and throughput enough to offset 5‑point cost.","{""action"": ""power_up"", ""reason"": ""High load, many degraded UEs; 6 dB boost should raise SINR and throughput enough to offset 5‑point cost.""}"
+n10_vehicular_overload,2,n10_vehicular_overload_s2,5,llm,power_up,cache,"High load, large degraded fraction, and low worst‑UE throughput suggest power increase will boost SINR and overall demand met, outweighing the 5‑point cost.","{
+  ""action"": ""power_up"",
+  ""reason"": ""High load, large degraded fraction, and low worst‑UE throughput suggest power increase will boost SINR and overall demand met, outweighing the 5‑point cost.""
+}"
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,5,llm,load_reduce,cache,Cell load is near capacity (0.91) with 20% degraded UEs; reducing active UEs will likely raise demand met to ~100% without any cost.,"{""action"": ""load_reduce"", ""reason"": ""Cell load is near capacity (0.91) with 20% degraded UEs; reducing active UEs will likely raise demand met to ~100% without any cost.""}"
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,5,llm,power_up,cache,"High load, low throughput, many degraded UEs; 6 dB boost should raise demand met >5 pts, outweighing power cost.","{""action"": ""power_up"", ""reason"": ""High load, low throughput, many degraded UEs; 6 dB boost should raise demand met >5 pts, outweighing power cost.""}"
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,5,llm,power_up,cache,"High load and 60% degraded UEs; modest throughput (74%). Power boost likely raises SINR, improving demand met >5% to offset 5‑point cost.","{""action"": ""power_up"", ""reason"": ""High load and 60% degraded UEs; modest throughput (74%). Power boost likely raises SINR, improving demand met >5% to offset 5‑point cost.""}"
+n5_static_overload,0,n5_static_overload_s0,5,llm,load_reduce,cache,High load (95.8%) and risk; dropping 40% UEs likely raises demand met near 100% without cost.,"{
+  ""action"": ""load_reduce"",
+  ""reason"": ""High load (95.8%) and risk; dropping 40% UEs likely raises demand met near 100% without cost.""
+}"
+n5_static_overload,1,n5_static_overload_s1,5,llm,sched_change,cache,High load and low worst‑UE throughput; PF improves fairness and likely raises average demand met without any power cost.,"{
+  ""action"": ""sched_change"",
+  ""reason"": ""High load and low worst‑UE throughput; PF improves fairness and likely raises average demand met without any power cost.""
+}"
+n5_static_overload,2,n5_static_overload_s2,5,llm,sched_change,cache,High load and very low worst‑UE throughput; switching to Proportional Fair improves fairness and likely raises overall demand met without any cost.,"{
+  ""action"": ""sched_change"",
+  ""reason"": ""High load and very low worst‑UE throughput; switching to Proportional Fair improves fairness and likely raises overall demand met without any cost.""
+}"
+n5_vehicular_overload,0,n5_vehicular_overload_s0,5,llm,power_up,cache,"High load, loss, and low worst‑UE throughput; 6 dB boost should raise SINR, improve overall demand met enough to offset 5‑point cost.","{
+  ""action"": ""power_up"",
+  ""reason"": ""High load, loss, and low worst‑UE throughput; 6 dB boost should raise SINR, improve overall demand met enough to offset 5‑point cost.""
+}"
+n5_vehicular_overload,1,n5_vehicular_overload_s1,5,llm,power_up,cache,"High load, loss, and low worst‑UE throughput; extra 6 dB should boost SINR and demand met >5 % offsetting power cost.","{""action"": ""power_up"", ""reason"": ""High load, loss, and low worst‑UE throughput; extra 6 dB should boost SINR and demand met >5 % offsetting power cost.""}"
+n5_vehicular_overload,2,n5_vehicular_overload_s2,5,llm,power_up,cache,"High load, many degraded UEs, low worst throughput; extra 6 dB likely boosts SINR and demand met enough to offset 5‑point cost.","{""action"": ""power_up"", ""reason"": ""High load, many degraded UEs, low worst throughput; extra 6 dB likely boosts SINR and demand met enough to offset 5‑point cost.""}"
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,10,rules,power_up,,,
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,10,rules,power_up,,,
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,10,rules,power_up,,,
+n10_static_overload,0,n10_static_overload_s0,10,rules,power_up,,,
+n10_static_overload,1,n10_static_overload_s1,10,rules,power_up,,,
+n10_static_overload,2,n10_static_overload_s2,10,rules,power_up,,,
+n10_vehicular_overload,0,n10_vehicular_overload_s0,10,rules,power_up,,,
+n10_vehicular_overload,1,n10_vehicular_overload_s1,10,rules,power_up,,,
+n10_vehicular_overload,2,n10_vehicular_overload_s2,10,rules,power_up,,,
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,10,rules,no_action,,,
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,10,rules,power_up,,,
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,10,rules,power_up,,,
+n5_static_overload,0,n5_static_overload_s0,10,rules,power_up,,,
+n5_static_overload,1,n5_static_overload_s1,10,rules,power_up,,,
+n5_static_overload,2,n5_static_overload_s2,10,rules,power_up,,,
+n5_vehicular_overload,0,n5_vehicular_overload_s0,10,rules,power_up,,,
+n5_vehicular_overload,1,n5_vehicular_overload_s1,10,rules,power_up,,,
+n5_vehicular_overload,2,n5_vehicular_overload_s2,10,rules,power_up,,,
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,10,always_power_up,power_up,,,
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,10,always_power_up,power_up,,,
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,10,always_power_up,power_up,,,
+n10_static_overload,0,n10_static_overload_s0,10,always_power_up,power_up,,,
+n10_static_overload,1,n10_static_overload_s1,10,always_power_up,power_up,,,
+n10_static_overload,2,n10_static_overload_s2,10,always_power_up,power_up,,,
+n10_vehicular_overload,0,n10_vehicular_overload_s0,10,always_power_up,power_up,,,
+n10_vehicular_overload,1,n10_vehicular_overload_s1,10,always_power_up,power_up,,,
+n10_vehicular_overload,2,n10_vehicular_overload_s2,10,always_power_up,power_up,,,
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,10,always_power_up,power_up,,,
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,10,always_power_up,power_up,,,
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,10,always_power_up,power_up,,,
+n5_static_overload,0,n5_static_overload_s0,10,always_power_up,power_up,,,
+n5_static_overload,1,n5_static_overload_s1,10,always_power_up,power_up,,,
+n5_static_overload,2,n5_static_overload_s2,10,always_power_up,power_up,,,
+n5_vehicular_overload,0,n5_vehicular_overload_s0,10,always_power_up,power_up,,,
+n5_vehicular_overload,1,n5_vehicular_overload_s1,10,always_power_up,power_up,,,
+n5_vehicular_overload,2,n5_vehicular_overload_s2,10,always_power_up,power_up,,,
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,10,always_no_action,no_action,,,
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,10,always_no_action,no_action,,,
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,10,always_no_action,no_action,,,
+n10_static_overload,0,n10_static_overload_s0,10,always_no_action,no_action,,,
+n10_static_overload,1,n10_static_overload_s1,10,always_no_action,no_action,,,
+n10_static_overload,2,n10_static_overload_s2,10,always_no_action,no_action,,,
+n10_vehicular_overload,0,n10_vehicular_overload_s0,10,always_no_action,no_action,,,
+n10_vehicular_overload,1,n10_vehicular_overload_s1,10,always_no_action,no_action,,,
+n10_vehicular_overload,2,n10_vehicular_overload_s2,10,always_no_action,no_action,,,
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,10,always_no_action,no_action,,,
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,10,always_no_action,no_action,,,
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,10,always_no_action,no_action,,,
+n5_static_overload,0,n5_static_overload_s0,10,always_no_action,no_action,,,
+n5_static_overload,1,n5_static_overload_s1,10,always_no_action,no_action,,,
+n5_static_overload,2,n5_static_overload_s2,10,always_no_action,no_action,,,
+n5_vehicular_overload,0,n5_vehicular_overload_s0,10,always_no_action,no_action,,,
+n5_vehicular_overload,1,n5_vehicular_overload_s1,10,always_no_action,no_action,,,
+n5_vehicular_overload,2,n5_vehicular_overload_s2,10,always_no_action,no_action,,,
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,10,random_draw,load_reduce,,,
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,10,random_draw,load_reduce,,,
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,10,random_draw,power_up,,,
+n10_static_overload,0,n10_static_overload_s0,10,random_draw,no_action,,,
+n10_static_overload,1,n10_static_overload_s1,10,random_draw,load_reduce,,,
+n10_static_overload,2,n10_static_overload_s2,10,random_draw,load_reduce,,,
+n10_vehicular_overload,0,n10_vehicular_overload_s0,10,random_draw,sched_change,,,
+n10_vehicular_overload,1,n10_vehicular_overload_s1,10,random_draw,no_action,,,
+n10_vehicular_overload,2,n10_vehicular_overload_s2,10,random_draw,load_reduce,,,
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,10,random_draw,sched_change,,,
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,10,random_draw,no_action,,,
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,10,random_draw,no_action,,,
+n5_static_overload,0,n5_static_overload_s0,10,random_draw,power_up,,,
+n5_static_overload,1,n5_static_overload_s1,10,random_draw,sched_change,,,
+n5_static_overload,2,n5_static_overload_s2,10,random_draw,power_up,,,
+n5_vehicular_overload,0,n5_vehicular_overload_s0,10,random_draw,load_reduce,,,
+n5_vehicular_overload,1,n5_vehicular_overload_s1,10,random_draw,no_action,,,
+n5_vehicular_overload,2,n5_vehicular_overload_s2,10,random_draw,power_up,,,
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,10,llm,load_reduce,cache,High load (0.89) and 40% degraded UEs; worst UE only 38% demand met. Dropping 40% UEs likely raises average demand met well above 10‑point power cost.,"{
+  ""action"": ""load_reduce"",
+  ""reason"": ""High load (0.89) and 40% degraded UEs; worst UE only 38% demand met. Dropping 40% UEs likely raises average demand met well above 10‑point power cost.""
+}"
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,10,llm,sched_change,cache,"High load, low worst UE throughput, and large spread indicate unfair scheduling; switching to PF should boost average demand met without cost.","{""action"": ""sched_change"", ""reason"": ""High load, low worst UE throughput, and large spread indicate unfair scheduling; switching to PF should boost average demand met without cost.""}"
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,10,llm,sched_change,cache,High load and low worst‑UE throughput; PF improves fairness and worst‑UE demand without incurring power cost.,"{""action"": ""sched_change"", ""reason"": ""High load and low worst‑UE throughput; PF improves fairness and worst‑UE demand without incurring power cost.""}"
+n10_static_overload,0,n10_static_overload_s0,10,llm,load_reduce,cache,"High load (0.91) and low worst‑UE throughput (25%). Dropping 40% of UEs reduces congestion, likely raising overall demand met close to 100% without cost.","{
+  ""action"": ""load_reduce"",
+  ""reason"": ""High load (0.91) and low worst‑UE throughput (25%). Dropping 40% of UEs reduces congestion, likely raising overall demand met close to 100% without cost.""
+}"
+n10_static_overload,1,n10_static_overload_s1,10,llm,load_reduce,cache,"High load (0.906) and many degraded UEs; dropping 40% reduces congestion, likely raising average demand met well above cost of power increase.","{
+  ""action"": ""load_reduce"",
+  ""reason"": ""High load (0.906) and many degraded UEs; dropping 40% reduces congestion, likely raising average demand met well above cost of power increase.""
+}"
+n10_static_overload,2,n10_static_overload_s2,10,llm,no_action,cache,"Current throughput ~79% already high; power_up cost outweighs likely gain, scheduler change may reduce avg, load reduction cuts demand.","{
+  ""action"": ""no_action"",
+  ""reason"": ""Current throughput ~79% already high; power_up cost outweighs likely gain, scheduler change may reduce avg, load reduction cuts demand.""
+}"
+n10_vehicular_overload,0,n10_vehicular_overload_s0,10,llm,sched_change,cache,"High load and 60% degraded UEs; PF improves fairness and worst‑UE throughput without cost, likely raising overall demand met beyond current 73%.","{""action"": ""sched_change"", ""reason"": ""High load and 60% degraded UEs; PF improves fairness and worst‑UE throughput without cost, likely raising overall demand met beyond current 73%.""}"
+n10_vehicular_overload,1,n10_vehicular_overload_s1,10,llm,sched_change,cache,"High load and 80% degraded UEs; PF improves fairness and worst‑UE throughput, likely raising average demand met without incurring power cost.","{""action"": ""sched_change"", ""reason"": ""High load and 80% degraded UEs; PF improves fairness and worst‑UE throughput, likely raising average demand met without incurring power cost.""}"
+n10_vehicular_overload,2,n10_vehicular_overload_s2,10,llm,load_reduce,cache,"High load, low worst‑UE throughput, and many degraded users; dropping 40% of UEs should quickly improve average demand met without any cost.","{""action"": ""load_reduce"", ""reason"": ""High load, low worst‑UE throughput, and many degraded users; dropping 40% of UEs should quickly improve average demand met without any cost.""}"
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,10,llm,sched_change,cache,High SINR and throughput already; PF can improve fairness and reduce risk for degraded UEs without power cost.,"{""action"": ""sched_change"", ""reason"": ""High SINR and throughput already; PF can improve fairness and reduce risk for degraded UEs without power cost.""}"
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,10,llm,sched_change,cache,"High load, 60% degraded, low worst‑UE throughput; PF improves fairness and boosts demand met without cost, likely outweighing power‑up benefit.","{""action"": ""sched_change"", ""reason"": ""High load, 60% degraded, low worst‑UE throughput; PF improves fairness and boosts demand met without cost, likely outweighing power‑up benefit.""}"
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,10,llm,sched_change,cache,"High load and 60% degraded UEs; PF improves fairness and worst‑UE throughput without cost, likely raising overall demand met beyond current 74%.","{""action"": ""sched_change"", ""reason"": ""High load and 60% degraded UEs; PF improves fairness and worst‑UE throughput without cost, likely raising overall demand met beyond current 74%.""}"
+n5_static_overload,0,n5_static_overload_s0,10,llm,sched_change,cache,"High load, good SINR; power gain unlikely to offset 10‑point cost. Switching to Proportional Fair improves fairness and worst‑UE performance without any cost.","{
+  ""action"": ""sched_change"",
+  ""reason"": ""High load, good SINR; power gain unlikely to offset 10‑point cost. Switching to Proportional Fair improves fairness and worst‑UE performance without any cost.""
+}"
+n5_static_overload,1,n5_static_overload_s1,10,llm,load_reduce,cache,"Cell load is near capacity (0.935) with low worst‑UE throughput; dropping 40% of UEs reduces load, likely raising average demand met without any cost.","{""action"": ""load_reduce"", ""reason"": ""Cell load is near capacity (0.935) with low worst‑UE throughput; dropping 40% of UEs reduces load, likely raising average demand met without any cost.""}"
+n5_static_overload,2,n5_static_overload_s2,10,llm,sched_change,cache,"High load, poor worst‑UE throughput, and large spread suggest fairness issue; PF improves fairness without power cost, likely raising overall demand met.","{
+  ""action"": ""sched_change"",
+  ""reason"": ""High load, poor worst‑UE throughput, and large spread suggest fairness issue; PF improves fairness without power cost, likely raising overall demand met.""
+}"
+n5_vehicular_overload,0,n5_vehicular_overload_s0,10,llm,sched_change,cache,"High load and many degraded UEs; PF improves fairness and worst‑UE throughput without power cost, likely raising overall demand met.","{
+  ""action"": ""sched_change"",
+  ""reason"": ""High load and many degraded UEs; PF improves fairness and worst‑UE throughput without power cost, likely raising overall demand met.""
+}"
+n5_vehicular_overload,1,n5_vehicular_overload_s1,10,llm,sched_change,cache,"High load and poor fairness; switching to Proportional Fair improves worst‑UE throughput and overall demand met without cost, likely raising utility above current state.","{""action"": ""sched_change"", ""reason"": ""High load and poor fairness; switching to Proportional Fair improves worst‑UE throughput and overall demand met without cost, likely raising utility above current state.""}"
+n5_vehicular_overload,2,n5_vehicular_overload_s2,10,llm,sched_change,cache,High spread and many degraded UEs; PF improves fairness and likely raises overall demand met without cost.,"{""action"": ""sched_change"", ""reason"": ""High spread and many degraded UEs; PF improves fairness and likely raises overall demand met without cost.""}"
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,15,rules,power_up,,,
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,15,rules,power_up,,,
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,15,rules,power_up,,,
+n10_static_overload,0,n10_static_overload_s0,15,rules,load_reduce,,,
+n10_static_overload,1,n10_static_overload_s1,15,rules,power_up,,,
+n10_static_overload,2,n10_static_overload_s2,15,rules,power_up,,,
+n10_vehicular_overload,0,n10_vehicular_overload_s0,15,rules,power_up,,,
+n10_vehicular_overload,1,n10_vehicular_overload_s1,15,rules,power_up,,,
+n10_vehicular_overload,2,n10_vehicular_overload_s2,15,rules,power_up,,,
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,15,rules,no_action,,,
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,15,rules,power_up,,,
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,15,rules,power_up,,,
+n5_static_overload,0,n5_static_overload_s0,15,rules,no_action,,,
+n5_static_overload,1,n5_static_overload_s1,15,rules,power_up,,,
+n5_static_overload,2,n5_static_overload_s2,15,rules,power_up,,,
+n5_vehicular_overload,0,n5_vehicular_overload_s0,15,rules,power_up,,,
+n5_vehicular_overload,1,n5_vehicular_overload_s1,15,rules,power_up,,,
+n5_vehicular_overload,2,n5_vehicular_overload_s2,15,rules,power_up,,,
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,15,always_power_up,power_up,,,
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,15,always_power_up,power_up,,,
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,15,always_power_up,power_up,,,
+n10_static_overload,0,n10_static_overload_s0,15,always_power_up,power_up,,,
+n10_static_overload,1,n10_static_overload_s1,15,always_power_up,power_up,,,
+n10_static_overload,2,n10_static_overload_s2,15,always_power_up,power_up,,,
+n10_vehicular_overload,0,n10_vehicular_overload_s0,15,always_power_up,power_up,,,
+n10_vehicular_overload,1,n10_vehicular_overload_s1,15,always_power_up,power_up,,,
+n10_vehicular_overload,2,n10_vehicular_overload_s2,15,always_power_up,power_up,,,
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,15,always_power_up,power_up,,,
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,15,always_power_up,power_up,,,
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,15,always_power_up,power_up,,,
+n5_static_overload,0,n5_static_overload_s0,15,always_power_up,power_up,,,
+n5_static_overload,1,n5_static_overload_s1,15,always_power_up,power_up,,,
+n5_static_overload,2,n5_static_overload_s2,15,always_power_up,power_up,,,
+n5_vehicular_overload,0,n5_vehicular_overload_s0,15,always_power_up,power_up,,,
+n5_vehicular_overload,1,n5_vehicular_overload_s1,15,always_power_up,power_up,,,
+n5_vehicular_overload,2,n5_vehicular_overload_s2,15,always_power_up,power_up,,,
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,15,always_no_action,no_action,,,
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,15,always_no_action,no_action,,,
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,15,always_no_action,no_action,,,
+n10_static_overload,0,n10_static_overload_s0,15,always_no_action,no_action,,,
+n10_static_overload,1,n10_static_overload_s1,15,always_no_action,no_action,,,
+n10_static_overload,2,n10_static_overload_s2,15,always_no_action,no_action,,,
+n10_vehicular_overload,0,n10_vehicular_overload_s0,15,always_no_action,no_action,,,
+n10_vehicular_overload,1,n10_vehicular_overload_s1,15,always_no_action,no_action,,,
+n10_vehicular_overload,2,n10_vehicular_overload_s2,15,always_no_action,no_action,,,
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,15,always_no_action,no_action,,,
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,15,always_no_action,no_action,,,
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,15,always_no_action,no_action,,,
+n5_static_overload,0,n5_static_overload_s0,15,always_no_action,no_action,,,
+n5_static_overload,1,n5_static_overload_s1,15,always_no_action,no_action,,,
+n5_static_overload,2,n5_static_overload_s2,15,always_no_action,no_action,,,
+n5_vehicular_overload,0,n5_vehicular_overload_s0,15,always_no_action,no_action,,,
+n5_vehicular_overload,1,n5_vehicular_overload_s1,15,always_no_action,no_action,,,
+n5_vehicular_overload,2,n5_vehicular_overload_s2,15,always_no_action,no_action,,,
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,15,random_draw,load_reduce,,,
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,15,random_draw,sched_change,,,
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,15,random_draw,sched_change,,,
+n10_static_overload,0,n10_static_overload_s0,15,random_draw,load_reduce,,,
+n10_static_overload,1,n10_static_overload_s1,15,random_draw,no_action,,,
+n10_static_overload,2,n10_static_overload_s2,15,random_draw,power_up,,,
+n10_vehicular_overload,0,n10_vehicular_overload_s0,15,random_draw,no_action,,,
+n10_vehicular_overload,1,n10_vehicular_overload_s1,15,random_draw,no_action,,,
+n10_vehicular_overload,2,n10_vehicular_overload_s2,15,random_draw,power_up,,,
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,15,random_draw,sched_change,,,
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,15,random_draw,load_reduce,,,
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,15,random_draw,no_action,,,
+n5_static_overload,0,n5_static_overload_s0,15,random_draw,load_reduce,,,
+n5_static_overload,1,n5_static_overload_s1,15,random_draw,sched_change,,,
+n5_static_overload,2,n5_static_overload_s2,15,random_draw,power_up,,,
+n5_vehicular_overload,0,n5_vehicular_overload_s0,15,random_draw,power_up,,,
+n5_vehicular_overload,1,n5_vehicular_overload_s1,15,random_draw,sched_change,,,
+n5_vehicular_overload,2,n5_vehicular_overload_s2,15,random_draw,power_up,,,
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,15,llm,sched_change,cache,"High load, low worst‑UE throughput and fairness; switching to Proportional Fair improves equity and likely raises overall demand met without any power cost.","{""action"": ""sched_change"", ""reason"": ""High load, low worst‑UE throughput and fairness; switching to Proportional Fair improves equity and likely raises overall demand met without any power cost.""}"
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,15,llm,load_reduce,cache,"High load and 60% degraded UEs; dropping 40% will relieve congestion, boost average demand met for remaining users without any cost.","{""action"": ""load_reduce"", ""reason"": ""High load and 60% degraded UEs; dropping 40% will relieve congestion, boost average demand met for remaining users without any cost.""}"
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,15,llm,sched_change,cache,"High load, low worst‑UE throughput, and large fairness spread suggest MaxC/I harms fairness; PF can boost degraded UEs without power cost, improving overall demand met.","{""action"": ""sched_change"", ""reason"": ""High load, low worst‑UE throughput, and large fairness spread suggest MaxC/I harms fairness; PF can boost degraded UEs without power cost, improving overall demand met.""}"
+n10_static_overload,0,n10_static_overload_s0,15,llm,load_reduce,cache,Very high load (0.9) and poor worst‑UE throughput (25%); dropping 40% of UEs should raise overall demand‑met percentage without any cost.,"{
+  ""action"": ""load_reduce"",
+  ""reason"": ""Very high load (0.9) and poor worst‑UE throughput (25%); dropping 40% of UEs should raise overall demand‑met percentage without any cost.""
+}"
+n10_static_overload,1,n10_static_overload_s1,15,llm,sched_change,cache,High load and poor worst‑UE throughput; switching to Proportional Fair improves fairness and likely raises overall demand met without cost.,"{""action"": ""sched_change"", ""reason"": ""High load and poor worst‑UE throughput; switching to Proportional Fair improves fairness and likely raises overall demand met without cost.""}"
+n10_static_overload,2,n10_static_overload_s2,15,llm,load_reduce,cache,High load (90%) and low worst‑UE throughput (14%) indicate congestion; dropping 40% of UEs should markedly boost demand‑met % without any cost.,"{""action"": ""load_reduce"", ""reason"": ""High load (90%) and low worst‑UE throughput (14%) indicate congestion; dropping 40% of UEs should markedly boost demand‑met % without any cost.""}"
+n10_vehicular_overload,0,n10_vehicular_overload_s0,15,llm,load_reduce,cache,"High load (0.85) and 60% degraded UEs; dropping 40% reduces congestion, likely raising demand‑met % substantially without any cost.","{
+  ""action"": ""load_reduce"",
+  ""reason"": ""High load (0.85) and 60% degraded UEs; dropping 40% reduces congestion, likely raising demand‑met % substantially without any cost.""
+}"
+n10_vehicular_overload,1,n10_vehicular_overload_s1,15,llm,sched_change,cache,High load and poor worst‑UE throughput; switching to PF improves fairness and edge performance without incurring power cost.,"{
+  ""action"": ""sched_change"",
+  ""reason"": ""High load and poor worst‑UE throughput; switching to PF improves fairness and edge performance without incurring power cost.""
+}"
+n10_vehicular_overload,2,n10_vehicular_overload_s2,15,llm,sched_change,cache,"High load and poor worst‑UE performance; switching to Proportional Fair improves fairness and edge throughput without power cost, likely raising overall demand met.","{""action"": ""sched_change"", ""reason"": ""High load and poor worst‑UE performance; switching to Proportional Fair improves fairness and edge throughput without power cost, likely raising overall demand met.""}"
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,15,llm,sched_change,cache,High load and 20% degraded UEs; switching to Proportional Fair improves fairness and worst‑UE throughput without incurring power cost.,"{
+  ""action"": ""sched_change"",
+  ""reason"": ""High load and 20% degraded UEs; switching to Proportional Fair improves fairness and worst‑UE throughput without incurring power cost.""
+}"
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,15,llm,sched_change,cache,"High load and many degraded UEs; PF improves fairness and worst‑UE throughput without cost, likely raising overall demand met.","{""action"": ""sched_change"", ""reason"": ""High load and many degraded UEs; PF improves fairness and worst‑UE throughput without cost, likely raising overall demand met.""}"
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,15,llm,sched_change,cache,"High load and risk; PF improves fairness and worst‑UE throughput without cost, likely raising overall demand met beyond current 74%.","{""action"": ""sched_change"", ""reason"": ""High load and risk; PF improves fairness and worst‑UE throughput without cost, likely raising overall demand met beyond current 74%.""}"
+n5_static_overload,0,n5_static_overload_s0,15,llm,load_reduce,cache,"High load (0.96) risks degradation; dropping 40% of UEs likely restores demand‑met to ~100% without cost, maximizing utility.","{
+  ""action"": ""load_reduce"",
+  ""reason"": ""High load (0.96) risks degradation; dropping 40% of UEs likely restores demand‑met to ~100% without cost, maximizing utility.""
+}"
+n5_static_overload,1,n5_static_overload_s1,15,llm,power_up,cache,"High load and moderate SINR; 6 dB boost should raise average throughput above 90%, offsetting the 15‑point cost.","{
+  ""action"": ""power_up"",
+  ""reason"": ""High load and moderate SINR; 6 dB boost should raise average throughput above 90%, offsetting the 15‑point cost.""
+}"
+n5_static_overload,2,n5_static_overload_s2,15,llm,sched_change,cache,"High load and poor fairness; PF improves worst UE throughput and overall demand met without cost, likely raising utility above current 70%.","{""action"": ""sched_change"", ""reason"": ""High load and poor fairness; PF improves worst UE throughput and overall demand met without cost, likely raising utility above current 70%.""}"
+n5_vehicular_overload,0,n5_vehicular_overload_s0,15,llm,load_reduce,cache,"High load, loss, and risk; dropping 40% of UEs likely raises demand met for remaining users without any power cost.","{
+  ""action"": ""load_reduce"",
+  ""reason"": ""High load, loss, and risk; dropping 40% of UEs likely raises demand met for remaining users without any power cost.""
+}"
+n5_vehicular_overload,1,n5_vehicular_overload_s1,15,llm,sched_change,cache,"High load, low worst‑UE throughput and fairness; switching to Proportional Fair improves equity and overall demand met without power cost.","{""action"": ""sched_change"", ""reason"": ""High load, low worst‑UE throughput and fairness; switching to Proportional Fair improves equity and overall demand met without power cost.""}"
+n5_vehicular_overload,2,n5_vehicular_overload_s2,15,llm,sched_change,cache,"High load, low worst‑UE throughput, and many degraded users; PF improves fairness and worst‑UE performance without cost, likely raising overall demand met.","{""action"": ""sched_change"", ""reason"": ""High load, low worst‑UE throughput, and many degraded users; PF improves fairness and worst‑UE performance without cost, likely raising overall demand met.""}"
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,20,rules,no_action,,,
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,20,rules,power_up,,,
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,20,rules,power_up,,,
+n10_static_overload,0,n10_static_overload_s0,20,rules,load_reduce,,,
+n10_static_overload,1,n10_static_overload_s1,20,rules,power_up,,,
+n10_static_overload,2,n10_static_overload_s2,20,rules,power_up,,,
+n10_vehicular_overload,0,n10_vehicular_overload_s0,20,rules,power_up,,,
+n10_vehicular_overload,1,n10_vehicular_overload_s1,20,rules,power_up,,,
+n10_vehicular_overload,2,n10_vehicular_overload_s2,20,rules,power_up,,,
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,20,rules,no_action,,,
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,20,rules,power_up,,,
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,20,rules,power_up,,,
+n5_static_overload,0,n5_static_overload_s0,20,rules,no_action,,,
+n5_static_overload,1,n5_static_overload_s1,20,rules,power_up,,,
+n5_static_overload,2,n5_static_overload_s2,20,rules,power_up,,,
+n5_vehicular_overload,0,n5_vehicular_overload_s0,20,rules,power_up,,,
+n5_vehicular_overload,1,n5_vehicular_overload_s1,20,rules,power_up,,,
+n5_vehicular_overload,2,n5_vehicular_overload_s2,20,rules,power_up,,,
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,20,always_power_up,power_up,,,
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,20,always_power_up,power_up,,,
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,20,always_power_up,power_up,,,
+n10_static_overload,0,n10_static_overload_s0,20,always_power_up,power_up,,,
+n10_static_overload,1,n10_static_overload_s1,20,always_power_up,power_up,,,
+n10_static_overload,2,n10_static_overload_s2,20,always_power_up,power_up,,,
+n10_vehicular_overload,0,n10_vehicular_overload_s0,20,always_power_up,power_up,,,
+n10_vehicular_overload,1,n10_vehicular_overload_s1,20,always_power_up,power_up,,,
+n10_vehicular_overload,2,n10_vehicular_overload_s2,20,always_power_up,power_up,,,
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,20,always_power_up,power_up,,,
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,20,always_power_up,power_up,,,
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,20,always_power_up,power_up,,,
+n5_static_overload,0,n5_static_overload_s0,20,always_power_up,power_up,,,
+n5_static_overload,1,n5_static_overload_s1,20,always_power_up,power_up,,,
+n5_static_overload,2,n5_static_overload_s2,20,always_power_up,power_up,,,
+n5_vehicular_overload,0,n5_vehicular_overload_s0,20,always_power_up,power_up,,,
+n5_vehicular_overload,1,n5_vehicular_overload_s1,20,always_power_up,power_up,,,
+n5_vehicular_overload,2,n5_vehicular_overload_s2,20,always_power_up,power_up,,,
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,20,always_no_action,no_action,,,
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,20,always_no_action,no_action,,,
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,20,always_no_action,no_action,,,
+n10_static_overload,0,n10_static_overload_s0,20,always_no_action,no_action,,,
+n10_static_overload,1,n10_static_overload_s1,20,always_no_action,no_action,,,
+n10_static_overload,2,n10_static_overload_s2,20,always_no_action,no_action,,,
+n10_vehicular_overload,0,n10_vehicular_overload_s0,20,always_no_action,no_action,,,
+n10_vehicular_overload,1,n10_vehicular_overload_s1,20,always_no_action,no_action,,,
+n10_vehicular_overload,2,n10_vehicular_overload_s2,20,always_no_action,no_action,,,
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,20,always_no_action,no_action,,,
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,20,always_no_action,no_action,,,
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,20,always_no_action,no_action,,,
+n5_static_overload,0,n5_static_overload_s0,20,always_no_action,no_action,,,
+n5_static_overload,1,n5_static_overload_s1,20,always_no_action,no_action,,,
+n5_static_overload,2,n5_static_overload_s2,20,always_no_action,no_action,,,
+n5_vehicular_overload,0,n5_vehicular_overload_s0,20,always_no_action,no_action,,,
+n5_vehicular_overload,1,n5_vehicular_overload_s1,20,always_no_action,no_action,,,
+n5_vehicular_overload,2,n5_vehicular_overload_s2,20,always_no_action,no_action,,,
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,20,random_draw,load_reduce,,,
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,20,random_draw,power_up,,,
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,20,random_draw,power_up,,,
+n10_static_overload,0,n10_static_overload_s0,20,random_draw,power_up,,,
+n10_static_overload,1,n10_static_overload_s1,20,random_draw,load_reduce,,,
+n10_static_overload,2,n10_static_overload_s2,20,random_draw,no_action,,,
+n10_vehicular_overload,0,n10_vehicular_overload_s0,20,random_draw,no_action,,,
+n10_vehicular_overload,1,n10_vehicular_overload_s1,20,random_draw,sched_change,,,
+n10_vehicular_overload,2,n10_vehicular_overload_s2,20,random_draw,no_action,,,
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,20,random_draw,power_up,,,
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,20,random_draw,power_up,,,
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,20,random_draw,no_action,,,
+n5_static_overload,0,n5_static_overload_s0,20,random_draw,no_action,,,
+n5_static_overload,1,n5_static_overload_s1,20,random_draw,no_action,,,
+n5_static_overload,2,n5_static_overload_s2,20,random_draw,sched_change,,,
+n5_vehicular_overload,0,n5_vehicular_overload_s0,20,random_draw,load_reduce,,,
+n5_vehicular_overload,1,n5_vehicular_overload_s1,20,random_draw,load_reduce,,,
+n5_vehicular_overload,2,n5_vehicular_overload_s2,20,random_draw,sched_change,,,
+n10_pedestrian_overload,0,n10_pedestrian_overload_s0,20,llm,load_reduce,cache,"High load and many degraded UEs; dropping 40% will relieve congestion, raise average demand met close to 100% without cost.","{
+  ""action"": ""load_reduce"",
+  ""reason"": ""High load and many degraded UEs; dropping 40% will relieve congestion, raise average demand met close to 100% without cost.""
+}"
+n10_pedestrian_overload,1,n10_pedestrian_overload_s1,20,llm,sched_change,cache,"High load, many degraded UEs, and very low worst‑UE throughput; switching to Proportional Fair improves fairness and demand met without incurring power cost.","{""action"": ""sched_change"", ""reason"": ""High load, many degraded UEs, and very low worst‑UE throughput; switching to Proportional Fair improves fairness and demand met without incurring power cost.""}"
+n10_pedestrian_overload,2,n10_pedestrian_overload_s2,20,llm,sched_change,cache,"High load and many degraded UEs; PF improves fairness, boosting worst‑UE throughput without cost, likely raising overall demand met more than power_up's penalty.","{""action"": ""sched_change"", ""reason"": ""High load and many degraded UEs; PF improves fairness, boosting worst‑UE throughput without cost, likely raising overall demand met more than power_up's penalty.""}"
+n10_static_overload,0,n10_static_overload_s0,20,llm,sched_change,cache,High load and low worst‑UE throughput; switching to Proportional Fair improves fairness and overall demand met without incurring power cost.,"{
+  ""action"": ""sched_change"",
+  ""reason"": ""High load and low worst‑UE throughput; switching to Proportional Fair improves fairness and overall demand met without incurring power cost.""
+}"
+n10_static_overload,1,n10_static_overload_s1,20,llm,load_reduce,cache,"High load and poor worst‑UE performance; dropping 40% of UEs instantly relieves congestion, likely raising demand‑met % dramatically without cost.","{
+  ""action"": ""load_reduce"",
+  ""reason"": ""High load and poor worst‑UE performance; dropping 40% of UEs instantly relieves congestion, likely raising demand‑met % dramatically without cost.""
+}"
+n10_static_overload,2,n10_static_overload_s2,20,llm,sched_change,cache,High load and poor worst‑UE throughput; PF improves fairness and overall demand met without power cost.,"{
+  ""action"": ""sched_change"",
+  ""reason"": ""High load and poor worst‑UE throughput; PF improves fairness and overall demand met without power cost.""
+}"
+n10_vehicular_overload,0,n10_vehicular_overload_s0,20,llm,sched_change,cache,"High load, low worst‑UE throughput and many degraded users; switching to PF improves fairness and worst‑case demand without any power cost.","{
+  ""action"": ""sched_change"",
+  ""reason"": ""High load, low worst‑UE throughput and many degraded users; switching to PF improves fairness and worst‑case demand without any power cost.""
+}"
+n10_vehicular_overload,1,n10_vehicular_overload_s1,20,llm,power_up,cache,"High load, low worst‑UE throughput, and many degraded users; 6 dB boost should raise SINR and overall demand met enough to offset 20‑point cost.","{""action"": ""power_up"", ""reason"": ""High load, low worst‑UE throughput, and many degraded users; 6 dB boost should raise SINR and overall demand met enough to offset 20‑point cost.""}"
+n10_vehicular_overload,2,n10_vehicular_overload_s2,20,llm,load_reduce,cache,"High load (0.873) and many degraded UEs (40%); reducing active UEs will relieve congestion, likely raising average demand met well above current 70%.","{""action"": ""load_reduce"", ""reason"": ""High load (0.873) and many degraded UEs (40%); reducing active UEs will relieve congestion, likely raising average demand met well above current 70%.""}"
+n5_pedestrian_overload,0,n5_pedestrian_overload_s0,20,llm,no_action,cache,High SINR and throughput; power up cost outweighs marginal gain; scheduler already yielding good fairness; no need to drop load.,"{""action"":""no_action"",""reason"":""High SINR and throughput; power up cost outweighs marginal gain; scheduler already yielding good fairness; no need to drop load.""}"
+n5_pedestrian_overload,1,n5_pedestrian_overload_s1,20,llm,load_reduce,cache,"High load, many degraded UEs, low worst‑UE throughput; reducing active UEs will relieve congestion and raise average demand met significantly.","{""action"": ""load_reduce"", ""reason"": ""High load, many degraded UEs, low worst‑UE throughput; reducing active UEs will relieve congestion and raise average demand met significantly.""}"
+n5_pedestrian_overload,2,n5_pedestrian_overload_s2,20,llm,sched_change,cache,High load and many degraded UEs; switching to Proportional Fair improves fairness and worst‑UE throughput without incurring power cost.,"{
+  ""action"": ""sched_change"",
+  ""reason"": ""High load and many degraded UEs; switching to Proportional Fair improves fairness and worst‑UE throughput without incurring power cost.""
+}"
+n5_static_overload,0,n5_static_overload_s0,20,llm,no_action,cache,"Throughput already ~90% with good SINR; power up cost outweighs modest gain, scheduler change may reduce avg, load reduction harms service.","{""action"": ""no_action"", ""reason"": ""Throughput already ~90% with good SINR; power up cost outweighs modest gain, scheduler change may reduce avg, load reduction harms service.""}"
+n5_static_overload,1,n5_static_overload_s1,20,llm,sched_change,cache,High load and poor worst‑UE throughput; PF scheduler improves fairness and likely raises overall demand met without power cost.,"{""action"": ""sched_change"", ""reason"": ""High load and poor worst‑UE throughput; PF scheduler improves fairness and likely raises overall demand met without power cost.""}"
+n5_static_overload,2,n5_static_overload_s2,20,llm,load_reduce,cache,"High load and very low worst‑UE throughput; dropping 40% of UEs improves average demand met without cost, outweighing other options.","{""action"": ""load_reduce"", ""reason"": ""High load and very low worst‑UE throughput; dropping 40% of UEs improves average demand met without cost, outweighing other options.""}"
+n5_vehicular_overload,0,n5_vehicular_overload_s0,20,llm,load_reduce,cache,"High load, low worst‑UE throughput, and many degraded users; dropping 40% of UEs should relieve congestion and raise average demand met without cost.","{
+  ""action"": ""load_reduce"",
+  ""reason"": ""High load, low worst‑UE throughput, and many degraded users; dropping 40% of UEs should relieve congestion and raise average demand met without cost.""
+}"
+n5_vehicular_overload,1,n5_vehicular_overload_s1,20,llm,sched_change,cache,"High load, low throughput, and many degraded UEs; switching to Proportional Fair improves fairness and worst‑UE performance without cost, likely raising average demand met.","{""action"": ""sched_change"", ""reason"": ""High load, low throughput, and many degraded UEs; switching to Proportional Fair improves fairness and worst‑UE performance without cost, likely raising average demand met.""}"
+n5_vehicular_overload,2,n5_vehicular_overload_s2,20,llm,load_reduce,cache,"High load (0.82) and 60% degraded UEs; reducing users eases congestion, likely boosting demand met far above cost of power increase.","{
+  ""action"": ""load_reduce"",
+  ""reason"": ""High load (0.82) and 60% degraded UEs; reducing users eases congestion, likely boosting demand met far above cost of power increase.""
+}"
