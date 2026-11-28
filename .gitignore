@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+tmp_export.csv
+.pytest_cache/
+.env
