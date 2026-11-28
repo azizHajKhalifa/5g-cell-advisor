@@ -2,8 +2,7 @@
 
 A prototype for early warning and action advice on a single 5G cell, built on a Simu5G dataset (108 runs, 60 s each, 0.5 s grid).
 
-**Live dashboard:** _add link after deployment_
-
+**Live dashboard:** https://5g-cell-advisor.streamlit.app
 ## What was implemented
 
 - **Early-warning predictor.** Predicts whether a UE on a healthy baseline run will become degraded (throughput under 80% of offered load, or delay over 1 s) within the next 5 s. It uses causal features only and leave-one-seed-out evaluation. Pooled average precision is 0.76 (95% CI 0.70-0.82) against a 6.4% base rate, compared with 0.10-0.13 for single-feature baselines and 0.72 for logistic regression.
